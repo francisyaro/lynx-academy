@@ -284,25 +284,25 @@ export default async function CourseDetailPage({
                   Votre formateur référent
                 </h2>
                 <div className="flex flex-col sm:flex-row items-start gap-6">
-                  <div className="w-20 h-20 rounded-2xl bg-violet-50 border border-violet-200 p-2 flex items-center justify-center shrink-0">
+                  <div className="w-28 h-28 rounded-full bg-violet-50 border-2 border-violet-300 shadow-md overflow-hidden flex items-center justify-center shrink-0">
                     <img
                       src={
                         instructor.photo_url ||
-                        "/images/logo-ehslynxafrik-compact.png"
+                        "/images/dionibe-some.png"
                       }
                       alt={instructor.full_name}
-                      className="max-h-full max-w-full object-contain"
+                      className="w-full h-full object-cover"
                     />
                   </div>
                   <div className="space-y-2">
-                    <h3 className="text-lg font-extrabold text-[#4c1d95]">
+                    <h3 className="text-xl font-extrabold text-[#4c1d95]">
                       {instructor.full_name}
                     </h3>
-                    <p className="text-sm font-semibold text-emerald-800">
+                    <p className="text-sm font-bold text-emerald-800">
                       {instructor.title}
                     </p>
-                    <p className="text-xs text-slate-500">
-                      <strong>Qualifications déclarées :</strong>{" "}
+                    <p className="text-xs font-medium text-slate-600 bg-violet-50/70 px-3 py-1.5 rounded-xl border border-violet-100">
+                      <strong>Qualifications &amp; Accréditations :</strong>{" "}
                       {instructor.qualifications}
                     </p>
                     <p className="text-sm text-slate-700 leading-relaxed pt-1">

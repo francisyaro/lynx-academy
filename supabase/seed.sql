@@ -28,7 +28,7 @@ INSERT INTO site_settings (
   '{"linkedin": "https://linkedin.com", "facebook": "https://facebook.com", "youtube": "https://youtube.com"}'::jsonb
 ) ON CONFLICT (id) DO NOTHING;
 
--- Formateur initial (alimenté et modifiable depuis l'administration, sans identité inventée)
+-- Formateur référent officiel : Dionibé SOMÉ, CIH, CSP, CPH
 INSERT INTO instructors (
   id,
   full_name,
@@ -36,16 +36,25 @@ INSERT INTO instructors (
   qualifications,
   short_bio,
   full_bio,
-  expertise_areas
+  expertise_areas,
+  photo_url
 ) VALUES (
   '00000000-0000-0000-0000-000000000101',
-  'Formateur Principal EHS LYNX AFRIK (À configurer dans l''Administration)',
-  'Spécialiste en Hygiène Industrielle & Prévention des Risques Professionnels',
-  'Qualifications officielles à renseigner par l''administrateur dans le panneau Formateurs',
-  'Formateur référent désigné par EHS LYNX AFRIK pour l''accompagnement pédagogique des modules d''hygiène du travail.',
-  'Ce profil de formateur est associé initialement aux huit modules du catalogue. Son identité nominative, sa photographie et ses titres exacts sont administrables directement depuis le back-office sans modification du code source.',
-  ARRAY['Hygiène du travail', 'Métrologie des expositions', 'Maîtrise des substances dangereuses', 'Ergonomie & Ambiances physiques']
-) ON CONFLICT (id) DO NOTHING;
+  'Dionibé SOMÉ, CIH, CSP, CPH',
+  'CEO - EHS LYNX | Directeur Programme iCertOHTA',
+  'Certifié en Hygiène Industrielle (CIH), en SST (CSP) et en Santé Publique Environnementale (CPH) • Formateur agréé OHTA',
+  'Certifié en Hygiène Industrielle, en SST et en Santé Publique Environnementale. Formateur agréé OHTA, CEO d''EHS LYNX et Directeur du Programme iCertOHTA.',
+  'Dionibé SOMÉ, CIH, CSP, CPH est certifié en Hygiène Industrielle, en Santé et Sécurité au Travail (SST) et en Santé Publique Environnementale. Formateur agréé OHTA, il dirige EHS LYNX (CEO) ainsi que le Programme iCertOHTA et accompagne les professionnels et entreprises dans la maîtrise opérationnelle des risques professionnels et environnementaux.',
+  ARRAY['Hygiène Industrielle (CIH)', 'Santé et Sécurité au Travail (CSP)', 'Santé Publique Environnementale (CPH)', 'Formation agréée OHTA & Programme iCertOHTA'],
+  '/images/dionibe-some.png'
+) ON CONFLICT (id) DO UPDATE SET
+  full_name = EXCLUDED.full_name,
+  title = EXCLUDED.title,
+  qualifications = EXCLUDED.qualifications,
+  short_bio = EXCLUDED.short_bio,
+  full_bio = EXCLUDED.full_bio,
+  expertise_areas = EXCLUDED.expertise_areas,
+  photo_url = EXCLUDED.photo_url;
 
 -- Insertion des 8 modules OHTA officiels (150 000 FCFA / XOF chacun)
 INSERT INTO courses (
