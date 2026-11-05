@@ -1,0 +1,41 @@
+name: LYNX ACADEMY — CI/CD & Quality Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  quality-and-tests:
+    name: Typecheck, Tests d'Acceptation (01-21) & Build Next.js
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Vérification stricte des types TypeScript
+        run: npm run typecheck
+
+      - name: Exécution des 21 Tests d'Acceptation Obligatoires
+        run: npm test
+
+      - name: Vérification d'absence de secrets exposés côté navigateur
+        run: |
+          if grep -rn "NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY" src/; then
+            echo "ERREUR CRITIQUE : Clé Service Role exposée côté client !"
+            exit 1
+          fi
+
+      - name: Compilation de production Next.js
+        run: npm run build
