@@ -405,10 +405,11 @@ export const INITIAL_COURSES: Course[] = [
     ohta_track_type: "intermediate_optional",
     price_xof: 350000,
     objectives: [
-      "Analyser les mécanismes physiologiques de thermorégulation et les pathologies liées à la chaleur et au froid",
-      "Utiliser l'instrumentation de mesure thermique et déterminer l'indice WBGT et l'astreinte thermique",
-      "Organiser les régimes travail-repos, l'acclimatation et l'hydratation des équipes exposées",
-      "Concevoir des mesures techniques de réduction du rayonnement thermique et d'amélioration de la ventilation",
+      "Identifier les sources de contrainte thermique en milieu de travail",
+      "Comprendre la nature de l'astreinte thermique subie par l'organisme",
+      "Évaluer l'ambiance thermique par des mesures et d'autres méthodes",
+      "Évaluer le risque lié à l'exposition à la contrainte thermique",
+      "Proposer des mesures de maîtrise adaptées à l'ambiance thermique",
     ],
     prerequisites: [
       "Connaissances fondamentales en hygiène du travail ou prévention SST.",
