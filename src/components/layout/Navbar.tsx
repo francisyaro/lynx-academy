@@ -22,7 +22,8 @@ interface NavbarProps {
 const NAV_LINKS = [
   { href: "/", label: "Accueil" },
   { href: "/formations", label: "Formations" },
-  { href: "/parcours-ohta", label: "Parcours OHTA" },
+  { href: "/parcours-ohta", label: "iCertOHTA" },
+  { href: "/master-classes", label: "Master Classes" },
   { href: "/webinaires", label: "Webinaires" },
   { href: "/bibliotheque", label: "Bibliothèque" },
   { href: "/actualites", label: "Actualités" },
@@ -94,7 +95,7 @@ export function Navbar({ user }: NavbarProps) {
               LYNX <span className="text-cyan-600">ACADEMY</span>
             </span>
             <span className="text-[11px] font-semibold text-emerald-700 tracking-wide mt-0.5">
-              par EHS LYNX AFRIK
+              Labor - Disciplina - Honestas
             </span>
           </div>
         </Link>

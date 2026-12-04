@@ -36,10 +36,11 @@ export default async function FormationsPage({
           Catalogue des Formations Professionnelles &amp; Modules OHTA
         </h1>
         <p className="text-violet-100 max-w-3xl text-sm sm:text-base">
-          Consultez les huit (8) modules officiels du programme de formation en
-          hygiène du travail (tarif initial : <strong>150 000 FCFA</strong> par
-          module) ainsi que nos formations spécialisées en santé-sécurité au
-          travail et environnement.
+          Consultez les huit (8) modules officiels du programme iCertOHTA en
+          hygiène du travail (<strong>250 000 FCFA</strong> pour OHTA201 et{" "}
+          <strong>350 000 FCFA</strong> pour les modules intermédiaires OHTA501 à
+          OHTA507) ainsi que nos formations et Master Classes en santé-sécurité
+          au travail.
         </p>
       </div>
 

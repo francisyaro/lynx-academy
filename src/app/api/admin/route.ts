@@ -130,6 +130,9 @@ export async function POST(request: Request) {
           qualifications: String(body.qualifications || ""),
           short_bio: String(body.short_bio || ""),
           full_bio: String(body.full_bio || ""),
+          photo_url: body.photo_url ? String(body.photo_url) : undefined,
+          linkedin_url: body.linkedin_url ? String(body.linkedin_url) : undefined,
+          email: body.email ? String(body.email) : undefined,
         }
       );
       return NextResponse.json({ instructor });

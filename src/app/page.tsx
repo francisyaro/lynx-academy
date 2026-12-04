@@ -37,11 +37,11 @@ export default function HomePage() {
               <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-cyan-400/30 text-cyan-300 text-xs font-semibold">
                 <Sparkles className="w-4 h-4" />
                 <span>
-                  Plateforme EdTech &amp; LMS — EHS LYNX AFRIK (Burkina Faso &amp; Afrique Francophone)
+                  {settings.motto || "Labor - Disciplina - Honestas"} • EHS LYNX AFRIK
                 </span>
               </div>
 
-              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
                 {settings.hero_title}
               </h1>
 
@@ -51,18 +51,18 @@ export default function HomePage() {
 
               <div className="pt-2 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/formations"
+                  href="/parcours-ohta"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition shadow-lg"
                 >
-                  {settings.hero_primary_cta}
+                  Programme iCertOHTA
                   <ArrowRight className="w-5 h-5" />
                 </Link>
                 <Link
-                  href="/webinaires"
+                  href="/master-classes"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-white/10 border border-white/25 hover:bg-white/20 transition"
                 >
-                  <Video className="w-5 h-5 text-cyan-300" />
-                  {settings.hero_secondary_cta}
+                  <GraduationCap className="w-5 h-5 text-cyan-300" />
+                  Master Classes
                 </Link>
               </div>
 
@@ -115,23 +115,23 @@ export default function HomePage() {
                   >
                     <GraduationCap className="w-7 h-7 text-cyan-400 mb-2" />
                     <div className="font-bold text-sm text-white group-hover:text-cyan-300">
-                      Formations OHTA &amp; SST
+                      Modules iCertOHTA
                     </div>
                     <p className="text-xs text-violet-200 mt-1">
-                      8 modules professionnels à 150 000 FCFA
+                      6 modules requis + 1 recommandé (250k – 350k FCFA)
                     </p>
                   </Link>
 
                   <Link
-                    href="/webinaires"
+                    href="/master-classes"
                     className="p-4 rounded-2xl bg-violet-950/60 border border-violet-700/50 hover:border-cyan-400 transition group"
                   >
-                    <Video className="w-7 h-7 text-cyan-400 mb-2" />
+                    <Award className="w-7 h-7 text-cyan-400 mb-2" />
                     <div className="font-bold text-sm text-white group-hover:text-cyan-300">
-                      Webinaires
+                      Master Classes
                     </div>
                     <p className="text-xs text-violet-200 mt-1">
-                      Sessions en direct &amp; échanges experts
+                      Cohortes présentiel inter / intra-entreprise
                     </p>
                   </Link>
 
@@ -268,11 +268,11 @@ export default function HomePage() {
                     OHTA201
                   </span>
                   <div className="text-sm font-semibold text-slate-900">
-                    Principes de base en hygiène du travail
+                    Principes fondamentaux de l&apos;hygiène du travail
                   </div>
                 </div>
                 <span className="text-xs font-bold text-slate-700">
-                  150 000 FCFA
+                  250 000 FCFA
                 </span>
               </div>
             </div>
@@ -293,9 +293,9 @@ export default function HomePage() {
               <div className="space-y-2">
                 {[
                   ["OHTA501", "Métrologie des substances dangereuses"],
-                  ["OHTA503", "Métrologie du Bruit et ses effets sur la santé"],
+                  ["OHTA503", "Mesure du bruit et ses effets sur la santé"],
                   ["OHTA505", "Contrôle des substances dangereuses"],
-                  ["OHTA507", "Effets des substances dangereuses sur la santé"],
+                  ["OHTA507", "Les effets des substances dangereuses sur la santé"],
                 ].map(([code, title]) => (
                   <div
                     key={code}
@@ -306,7 +306,7 @@ export default function HomePage() {
                       <span className="text-slate-800 font-medium">{title}</span>
                     </div>
                     <span className="font-bold text-slate-600 shrink-0 ml-2">
-                      150 000 FCFA
+                      350 000 FCFA
                     </span>
                   </div>
                 ))}
@@ -328,8 +328,8 @@ export default function HomePage() {
               </h3>
               <div className="space-y-2">
                 {[
-                  ["OHTA502", "Ambiances thermiques"],
-                  ["OHTA504", "L'amiante et autres particules fibreuses"],
+                  ["OHTA502", "L'environnement thermique"],
+                  ["OHTA504", "L'amiante"],
                   ["OHTA506", "L'essentiel de l'ergonomie"],
                 ].map(([code, title]) => (
                   <div
@@ -341,7 +341,7 @@ export default function HomePage() {
                       <span className="text-slate-800 font-medium">{title}</span>
                     </div>
                     <span className="font-bold text-slate-600 shrink-0 ml-2">
-                      150 000 FCFA
+                      350 000 FCFA
                     </span>
                   </div>
                 ))}

@@ -43,10 +43,11 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     ]);
   });
 
-  it("Test 02 : les huit modules affichent initialement un prix de 150 000 FCFA", () => {
+  it("Test 02 : les huit modules affichent les tarifs officiels (250 000 FCFA pour OHTA201 et 350 000 FCFA pour OHTA501-507)", () => {
     const courses = getPublicCourses({ ohtaOnly: true });
     for (const course of courses) {
-      expect(course.price_xof).toBe(150000);
+      const expectedPrice = course.code === "OHTA201" ? 250000 : 350000;
+      expect(course.price_xof).toBe(expectedPrice);
       expect(course.currency).toBe("XOF");
       expect(course.is_free).toBe(false);
     }
@@ -82,7 +83,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     });
 
     expect(enrollmentFlow.enrollment.user_id).toBe(existingLearner.id);
-    expect(enrollmentFlow.order?.amount_xof).toBe(150000);
+    expect(enrollmentFlow.order?.amount_xof).toBe(350000);
   });
 
   it("Test 05 : une formation gratuite est accessible sans paiement après inscription", () => {
@@ -157,7 +158,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
       processPaymentWebhookNotification({
         transactionRef: payment!.transaction_ref,
         providerTxId: "TX-HACK",
-        amountXof: 150000,
+        amountXof: 350000,
         status: "SUCCESS",
         idempotencyKey: "IDEMP-FRAUD-1",
         signature: "fausse-signature-forgée",
@@ -188,7 +189,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     const unsigned = {
       transactionRef: payment!.transaction_ref,
       providerTxId: payment!.provider_tx_id!,
-      amountXof: 150000,
+      amountXof: 350000,
       status: "SUCCESS" as const,
       idempotencyKey: "IDEMP-UNIQUE-505",
     };
@@ -234,7 +235,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     const failUnsigned = {
       transactionRef: payment!.transaction_ref,
       providerTxId: payment!.provider_tx_id!,
-      amountXof: 150000,
+      amountXof: 350000,
       status: "FAILED" as const,
       idempotencyKey: "IDEMP-FAIL-507",
     };
@@ -254,7 +255,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     const successUnsigned = {
       transactionRef: retriedPayment.transaction_ref,
       providerTxId: retriedPayment.provider_tx_id!,
-      amountXof: 150000,
+      amountXof: 350000,
       status: "SUCCESS" as const,
       idempotencyKey: "IDEMP-RETRY-SUCCESS-507",
     };
@@ -381,7 +382,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     const unsigned = {
       transactionRef: payment!.transaction_ref,
       providerTxId: payment!.provider_tx_id!,
-      amountXof: 150000,
+      amountXof: 250000,
       status: "SUCCESS" as const,
       idempotencyKey: "IDEMP-201-PROG",
     };
@@ -418,7 +419,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
       "apprenant@ehslynx.com",
       "ApprenantLynx@2026"
     );
-    const paidWebinarId = "20000000-0000-0000-0000-000000000002"; // 25 000 FCFA
+    const paidWebinarId = "20000000-0000-0000-0000-000000000003"; // 25 000 FCFA
     const provider = getPaymentProvider();
 
     const regFlow = registerForWebinar({
@@ -462,7 +463,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     const unsigned = {
       transactionRef: payment!.transaction_ref,
       providerTxId: payment!.provider_tx_id!,
-      amountXof: 150000,
+      amountXof: 350000,
       status: "SUCCESS" as const,
       idempotencyKey: "IDEMP-501-CERT-TEST",
     };
@@ -510,7 +511,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
       const unsigned = {
         transactionRef: payment!.transaction_ref,
         providerTxId: payment!.provider_tx_id!,
-        amountXof: 150000,
+        amountXof: course.price_xof,
         status: "SUCCESS" as const,
         idempotencyKey: `IDEMP-ICERT-${code}`,
       };
@@ -549,7 +550,7 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
 
   it("Test 19 : les interfaces principales sont conçues en mobile-first et disposent des données adaptées au mobile", () => {
     const courseDetails = getCourseBySlugOrId("OHTA501")!;
-    expect(courseDetails.course.price_xof).toBe(150000);
+    expect(courseDetails.course.price_xof).toBe(350000);
     expect(courseDetails.course.title).toContain("Métrologie");
     expect(courseDetails.chaptersOutline.length).toBeGreaterThan(0);
   });

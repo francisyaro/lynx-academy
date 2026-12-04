@@ -21,9 +21,11 @@ export default async function WebinairesPage() {
           Webinaires en Hygiène Industrielle, SST &amp; Environnement
         </h1>
         <p className="text-violet-100 max-w-3xl text-sm sm:text-base">
-          Participez à nos webinaires gratuits ou spécialisés animés par les
-          experts d&apos;EHS LYNX AFRIK. Le lien de visioconférence Zoom est
-          protégé et accessible uniquement aux inscrits confirmés.
+          Un espace dédié à la diffusion et à la vulgarisation des connaissances
+          et des innovations en hygiène industrielle et environnementale.
+          Chercheurs, professionnels, étudiants : venez partager vos recherches,
+          votre savoir et votre savoir-faire, et contribuer à l&apos;information
+          et à la formation de notre communauté.
         </p>
       </div>
 

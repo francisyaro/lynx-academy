@@ -12,7 +12,7 @@ import { getDb } from "@/lib/db/store";
 export default function AProposPage() {
   const db = getDb();
   const settings = db.site_settings;
-  const leadInstructor = db.instructors[0];
+  const instructors = db.instructors.filter((i) => i.is_active);
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
@@ -20,10 +20,11 @@ export default function AProposPage() {
         <div className="lg:col-span-8 space-y-4">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-cyan-300 text-xs font-bold">
             <ShieldCheck className="w-4 h-4" />
-            Présentation Institutionnelle
+            {settings.motto || "Labor - Disciplina - Honestas"}
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold">
-            LYNX ACADEMY — Une initiative d&apos;EHS LYNX AFRIK
+            LYNX ACADEMY — La plate-forme d&apos;excellence de formation et
+            d&apos;information en hygiène industrielle et environnementale
           </h1>
           <p className="text-violet-100 leading-relaxed text-sm sm:text-base">
             {settings.institution_presentation}
@@ -78,34 +79,74 @@ export default function AProposPage() {
         </div>
       </div>
 
-      {leadInstructor && (
-        <section className="bg-white rounded-3xl border border-slate-200 p-7 sm:p-9 shadow-sm flex flex-col md:flex-row items-center md:items-start gap-8">
-          <div className="w-32 h-32 rounded-full overflow-hidden border-2 border-violet-300 shadow-lg shrink-0 bg-violet-50">
-            <img
-              src={leadInstructor.photo_url || "/images/dionibe-some.png"}
-              alt={leadInstructor.full_name}
-              className="w-full h-full object-cover"
-            />
-          </div>
-          <div className="space-y-2.5 text-center md:text-left">
-            <span className="inline-block px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-violet-100 text-[#5b21b6]">
-              Direction &amp; Formateur Référent Agréé OHTA
-            </span>
-            <h2 className="text-2xl font-extrabold text-slate-900">
-              {leadInstructor.full_name}
-            </h2>
-            <p className="text-sm font-bold text-emerald-800">
-              {leadInstructor.title}
-            </p>
-            <p className="text-xs font-semibold text-slate-600">
-              {leadInstructor.qualifications}
-            </p>
-            <p className="text-sm text-slate-700 leading-relaxed pt-1">
-              {leadInstructor.full_bio}
-            </p>
-          </div>
-        </section>
-      )}
+      <section className="space-y-6">
+        <div>
+          <span className="text-xs font-extrabold uppercase tracking-wider text-[#5b21b6]">
+            Experts &amp; Instructeurs Agréés
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+            Équipe Pédagogique LYNX ACADEMY
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {instructors.map((inst) => (
+            <article
+              key={inst.id}
+              className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-6"
+            >
+              <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-violet-300 shadow-md shrink-0 bg-violet-50 flex items-center justify-center">
+                {inst.photo_url ? (
+                  <img
+                    src={inst.photo_url}
+                    alt={inst.full_name}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <span className="text-xl font-extrabold text-[#5b21b6]">
+                    {inst.full_name
+                      .replace(/^Dr\.\s*/i, "")
+                      .split(" ")
+                      .slice(0, 2)
+                      .map((n) => n[0])
+                      .join("")}
+                  </span>
+                )}
+              </div>
+
+              <div className="space-y-2 text-center sm:text-left flex-1">
+                <h3 className="text-lg font-extrabold text-[#4c1d95]">
+                  {inst.full_name}
+                </h3>
+                <p className="text-xs sm:text-sm font-bold text-emerald-800">
+                  {inst.title}
+                </p>
+                <p className="text-xs text-slate-600">{inst.qualifications}</p>
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed pt-1">
+                  {inst.full_bio}
+                </p>
+                <div className="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-3 text-xs">
+                  {inst.email && (
+                    <span className="text-slate-600 font-medium">
+                      {inst.email}
+                    </span>
+                  )}
+                  {inst.linkedin_url && (
+                    <a
+                      href={inst.linkedin_url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center px-2.5 py-1 rounded-lg bg-sky-50 text-sky-800 font-bold border border-sky-200 hover:bg-sky-100"
+                    >
+                      LinkedIn
+                    </a>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
 
       <div className="bg-white rounded-3xl border border-slate-200 p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div>

@@ -50,6 +50,99 @@ export default function ParcoursOhtaPage() {
         </div>
       </div>
 
+      {/* Aperçu du programme iCertOHTA (4 points officiels du docx) */}
+      <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+        <div>
+          <span className="text-xs font-extrabold uppercase tracking-wider text-[#5b21b6]">
+            International Certificate in Occupational Hygiene
+          </span>
+          <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">
+            Aperçu du programme iCertOHTA
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="p-5 rounded-2xl bg-violet-50/50 border border-violet-200 space-y-2.5">
+            <h3 className="text-base font-extrabold text-[#4c1d95]">
+              1. Qu&apos;est-ce que le programme iCertOHTA ?
+            </h3>
+            <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700">
+              <li>
+                • <strong>Formation certifiante en hygiène du travail</strong> :
+                renforcement des compétences en anticipation, reconnaissance,
+                évaluation et maîtrise des expositions aux agents chimiques,
+                physiques et biologiques.
+              </li>
+              <li>
+                • <strong>Reconnaissance internationale</strong> : certificat
+                reconnu par plusieurs organismes de certification, notamment le{" "}
+                <strong>BGC</strong> (États-Unis) et le <strong>CRBOH</strong>{" "}
+                (Canada).
+              </li>
+              <li>
+                • <strong>Préparation aux certifications professionnelles</strong>{" "}
+                : il ne constitue pas une certification de type CIH, mais prépare
+                aux examens de certification en hygiène industrielle.
+              </li>
+              <li>
+                • <strong>Formation professionnalisante</strong> : parcours
+                structuré de développement des compétences techniques (et non un
+                diplôme universitaire).
+              </li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-cyan-50/50 border border-cyan-200 space-y-2.5">
+            <h3 className="text-base font-extrabold text-cyan-900">
+              2. À qui s&apos;adresse le programme iCertOHTA ?
+            </h3>
+            <ul className="space-y-1 text-xs sm:text-sm text-slate-700">
+              <li>• Responsables et techniciens QHSE / SST</li>
+              <li>• Médecins et infirmiers en santé au travail</li>
+              <li>• Consultants en santé, sécurité et environnement</li>
+              <li>• Cadres et responsables d&apos;entreprises industrielles</li>
+              <li>• Inspecteurs et contrôleurs du travail</li>
+              <li>• Superviseurs et responsables d&apos;équipes</li>
+              <li>
+                • Étudiants et jeunes diplômés souhaitant se spécialiser en
+                hygiène du travail
+              </li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <h3 className="text-base font-extrabold text-slate-900">
+              3. Structure du programme iCertOHTA (6 requis + 1 recommandé)
+            </h3>
+            <ul className="space-y-1 text-xs sm:text-sm text-slate-700">
+              <li>
+                • <strong>4 modules obligatoires</strong> : OHTA 501, 503, 505 et
+                507 (350 000 FCFA / module).
+              </li>
+              <li>
+                • <strong>2 modules au choix</strong> parmi : OHTA 502, 504 ou
+                506 (350 000 FCFA / module).
+              </li>
+              <li>
+                • <strong>1 module recommandé</strong> : OHTA 201 (250 000 FCFA).
+              </li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-2">
+            <h3 className="text-base font-extrabold text-emerald-900">
+              4. Modalités pédagogiques
+            </h3>
+            <ul className="space-y-1 text-xs sm:text-sm text-slate-700">
+              <li>• À distance (virtuel)</li>
+              <li>• En format hybride</li>
+              <li>• En présentiel</li>
+              <li>• En intra-entreprise (sur les sites d&apos;opérations)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Les 4 distinctions essentielles (Section 8) */}
       <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
         <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">

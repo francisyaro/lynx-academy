@@ -17,12 +17,13 @@ export const INITIAL_INSTRUCTOR_ID = "00000000-0000-0000-0000-000000000101";
 
 export const INITIAL_SITE_SETTINGS: SiteSettings = {
   id: "global",
+  motto: "Labor - Disciplina - Honestas",
   hero_title:
-    "Développez vos compétences. Prévenez les risques. Protégez la santé au travail.",
+    "La plate-forme d'excellence de formation et d'information en hygiène industrielle et environnementale",
   hero_subtitle:
-    "Formez-vous aux meilleures pratiques en hygiène industrielle, santé et sécurité au travail et environnement, avec LYNX ACADEMY, une initiative d'EHS LYNX AFRIK.",
-  hero_primary_cta: "Découvrir les formations",
-  hero_secondary_cta: "Voir les prochains webinaires",
+    "Développez vos compétences, prévenez les risques et protégez la santé au travail avec LYNX ACADEMY, une initiative d'EHS LYNX AFRIK.",
+  hero_primary_cta: "Programme iCertOHTA",
+  hero_secondary_cta: "Master Classes & Webinaires",
   institution_presentation:
     "EHS LYNX AFRIK est un cabinet et organisme de référence spécialisé en hygiène industrielle, santé et sécurité au travail (SST) et environnement au Burkina Faso et en Afrique francophone. À travers LYNX ACADEMY, nous accompagnons les entreprises minières, industrielles, énergétiques et de services ainsi que les préventeurs dans le renforcement opérationnel des compétences et l'évaluation maîtrise des expositions professionnelles.",
   contact_address: "02 BP 5922 Ouagadougou 02, Burkina Faso",
@@ -98,21 +99,73 @@ export const INITIAL_INSTRUCTORS: Instructor[] = [
   {
     id: INITIAL_INSTRUCTOR_ID,
     profile_id: "00000000-0000-0000-0000-000000000002",
-    full_name: "Dionibé SOMÉ, CIH, CSP, CPH",
-    title: "CEO - EHS LYNX | Directeur Programme iCertOHTA",
+    full_name: "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA",
+    title:
+      "Instructeur principal du Programme iCertOHTA – Zone Afrique Francophone | Manager Général, Consultant & Formateur Principal EHS LYNX AFRIK",
     qualifications:
-      "Certifié en Hygiène Industrielle (CIH), en SST (CSP) et en Santé Publique Environnementale (CPH) • Formateur agréé OHTA",
+      "Certifié en Hygiène Industrielle (CIH), en Sécurité au travail (CSP) et en Santé Publique environnementale (CPH) • Spécialiste inscrit au registre Exposure Decision Analysis (EDA) de l'AIHA • Ambassadeur plénipotentiaire d'AIHA pour le Burkina Faso et l'Afrique francophone",
     short_bio:
-      "Certifié en Hygiène Industrielle, en SST et en Santé Publique Environnementale. Formateur agréé OHTA, CEO d'EHS LYNX et Directeur du Programme iCertOHTA.",
+      "Instructeur principal du Programme iCertOHTA (Zone Afrique Francophone), Manager Général / Consultant et Formateur Principal à EHS LYNX AFRIK, Ambassadeur plénipotentiaire d'AIHA.",
     full_bio:
-      "Dionibé SOMÉ, CIH, CSP, CPH est certifié en Hygiène Industrielle, en Santé et Sécurité au Travail (SST) et en Santé Publique Environnementale. Formateur agréé OHTA, il dirige EHS LYNX (CEO) ainsi que le Programme iCertOHTA et accompagne les professionnels et entreprises dans la maîtrise opérationnelle des risques professionnels et environnementaux.",
+      "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA est certifié en Hygiène Industrielle, en Sécurité au travail et en Santé Publique environnementale. Spécialiste inscrit au registre de l'American Industrial Hygiene Association (AIHA) dédié à l'analyse des données d'exposition professionnelle (Exposure Decision Analysis Registry) et Ambassadeur plénipotentiaire d'AIHA pour le Burkina Faso et l'Afrique francophone, il exerce comme Instructeur principal du Programme iCertOHTA et Manager Général / Formateur Principal d'EHS LYNX AFRIK.",
     expertise_areas: [
-      "Hygiène Industrielle (CIH)",
+      "Hygiène Industrielle (CIH) & Programme iCertOHTA",
+      "Analyse des données d'exposition professionnelle (AIHA EDA)",
       "Santé et Sécurité au Travail (CSP)",
       "Santé Publique Environnementale (CPH)",
-      "Formation agréée OHTA & Programme iCertOHTA",
     ],
     photo_url: "/images/dionibe-some.png",
+    linkedin_url: "https://www.linkedin.com",
+    email: "dsome.ehslynx@gmail.com | info@ehslynx.com",
+    is_active: true,
+    updated_at: NOW,
+  },
+  {
+    id: "00000000-0000-0000-0000-000000000102",
+    full_name: "Dr. Bertrand A.M. BATIONO, PhDc, PharmD, Msc Toxicology",
+    title: "Instructeur Lynx Academy",
+    qualifications: "PhDc, Docteur en Pharmacie (PharmD), Master en Toxicologie",
+    short_bio:
+      "Instructeur Lynx Academy spécialisé en toxicologie professionnelle et évaluation des risques chimiques.",
+    full_bio:
+      "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
+    expertise_areas: ["Toxicologie", "Risques chimiques", "Santé au travail"],
+    linkedin_url: "https://www.linkedin.com",
+    email: "info@ehslynx.com",
+    is_active: true,
+    updated_at: NOW,
+  },
+  {
+    id: "00000000-0000-0000-0000-000000000103",
+    full_name: "Dr. Adama COULIBALY, PharmD, Msc Toxicology",
+    title: "Instructeur Lynx Academy",
+    qualifications: "Docteur en Pharmacie (PharmD), Master en Toxicologie",
+    short_bio:
+      "Instructeur Lynx Academy spécialisé en toxicologie et hygiène des substances dangereuses.",
+    full_bio:
+      "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
+    expertise_areas: ["Toxicologie", "Substances dangereuses", "Prévention SST"],
+    linkedin_url: "https://www.linkedin.com",
+    email: "info@ehslynx.com",
+    is_active: true,
+    updated_at: NOW,
+  },
+  {
+    id: "00000000-0000-0000-0000-000000000104",
+    full_name: "Dr. Gilbert BAMA, Occ,Phys, Msc Toxicology",
+    title: "Instructeur Lynx Academy",
+    qualifications: "Médecin du travail (Occ. Phys.), Master en Toxicologie",
+    short_bio:
+      "Instructeur Lynx Academy spécialisé en médecine du travail, surveillance biologique et toxicologie.",
+    full_bio:
+      "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
+    expertise_areas: [
+      "Médecine du travail",
+      "Toxicologie professionnelle",
+      "Surveillance médicale des expositions",
+    ],
+    linkedin_url: "https://www.linkedin.com",
+    email: "info@ehslynx.com",
     is_active: true,
     updated_at: NOW,
   },
@@ -163,6 +216,7 @@ function createOhtaCourse(params: {
   description: string;
   level: "Fondamental" | "Intermédiaire";
   ohta_track_type: "foundation" | "core_mandatory" | "intermediate_optional";
+  price_xof: number;
   objectives: string[];
   prerequisites: string[];
   certification_info: string;
@@ -174,12 +228,12 @@ function createOhtaCourse(params: {
     title: params.title,
     subtitle: params.subtitle,
     description: params.description,
-    category_name: "Hygiène du travail (Filière OHTA)",
+    category_name: "Hygiène du travail (Filière iCertOHTA)",
     level: params.level,
     language: "Français",
     modality: "Hybride",
     duration_label: "À définir selon la session programmée par l'administration",
-    price_xof: 150000,
+    price_xof: params.price_xof,
     currency: "XOF",
     is_free: false,
     is_ohta_module: true,
@@ -219,24 +273,26 @@ export const INITIAL_COURSES: Course[] = [
     id: "10000000-0000-0000-0000-000000000201",
     code: "OHTA201",
     slug: "ohta201-principes-de-base-en-hygiene-du-travail",
-    title: "Principes de base en hygiène du travail",
+    title: "Principes fondamentaux de l'hygiène du travail",
     subtitle:
-      "Socle fondamental pour identifier, évaluer et maîtriser les facteurs de risque professionnels pour la santé des travailleurs.",
+      "Introduction aux concepts de base de l'hygiène industrielle et à l'approche méthodologique ARECC.",
     description:
-      "Le module OHTA201 introduit les principes fondamentaux de l'hygiène du travail. Il permet aux participants d'acquérir une vision globale des dangers chimiques, physiques, biologiques et ergonomiques présents en milieu professionnel, ainsi que des méthodes d'évaluation et de prévention reconnues internationalement.",
+      "Ce module propose une introduction complète aux concepts de base de l'hygiène industrielle : démarche ARECC (Anticipation, Reconnaissance, Évaluation, Contrôle et Communication), classes d'agents de risques, toxicologie industrielle essentielle et place de l'hygiéniste industriel dans l'approche pluridisciplinaire SST.",
     level: "Fondamental",
     ohta_track_type: "foundation",
+    price_xof: 250000,
     objectives: [
-      "Comprendre le rôle de l'hygiène du travail dans la prévention des maladies professionnelles",
-      "Identifier les grandes familles de dangers (chimiques, physiques, biologiques, ergonomiques)",
-      "Connaître les voies d'exposition et les principes d'évaluation des risques pour la santé",
-      "Appliquer la hiérarchie des mesures de maîtrise des expositions en entreprise",
+      "Définir l'hygiène industrielle et son approche méthodologique (ARECC)",
+      "Connaître le domaine d'application de l'hygiène industrielle : les classes des agents de risques (chimiques, physiques, biologiques) et les facteurs de risques ergonomiques et psychosociaux",
+      "Connaître le rôle et l'importance de l'hygiène industrielle dans l'approche pluridisciplinaire de gestion des services de santé et sécurité au travail",
+      "Connaître les concepts essentiels de toxicologie industrielle",
+      "Comprendre la profession d'hygiéniste industriel : éthique, rôle et responsabilités, opportunités et avantages",
     ],
     prerequisites: [
-      "Aucun prérequis formel n'est exigé pour ce module fondamental.",
+      "Aucun prérequis formel n'est exigé pour ce module recommandé.",
     ],
     certification_info:
-      "Module fondamental OHTA201. Attention : ce module constitue une excellente base mais ne compte pas parmi les six (6) modules intermédiaires exigés pour l'éligibilité au diplôme international ICertOHTA.",
+      "Module recommandé OHTA201 (250 000 FCFA). Attention : ce module constitue une base essentielle mais ne compte pas parmi les six (6) modules intermédiaires exigés pour l'éligibilité au certificat international iCertOHTA.",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000501",
@@ -244,45 +300,47 @@ export const INITIAL_COURSES: Course[] = [
     slug: "ohta501-metrologie-substances-dangereuses",
     title: "Métrologie des substances dangereuses",
     subtitle:
-      "Méthodologies d'échantillonnage, de prélèvement atmosphérique et d'analyse de l'exposition aux agents chimiques et poussières.",
+      "Techniques d'évaluation de l'exposition aux substances dangereuses en milieu professionnel et utilisation des données d'exposition.",
     description:
-      "Le module OHTA501 forme les professionnels à la conception et à la mise en œuvre de campagnes de mesurage des substances dangereuses (gaz, vapeurs, aérosols, poussières inhalables et alvéolaires) sur les lieux de travail, ainsi qu'à l'interprétation rigoureuse des résultats par rapport aux Valeurs Limites d'Exposition Professionnelle (VLEP).",
+      "Ce module aborde les techniques d'évaluation de l'exposition aux substances dangereuses en milieu professionnel et l'utilisation des données d'exposition dans l'évaluation des risques pour la santé.",
     level: "Intermédiaire",
     ohta_track_type: "core_mandatory",
+    price_xof: 350000,
     objectives: [
-      "Élaborer une stratégie d'échantillonnage représentative des groupes d'exposition homogènes (GEH)",
-      "Sélectionner et étalonner les pompes de prélèvement, cyclones, cassettes et supports de collecte",
-      "Réaliser des prélèvements individuels et d'ambiance selon les normes de référence",
-      "Calculer les concentrations pondérées dans le temps (TWA/VME) et interpréter les résultats",
+      "Décrire les principes de l'évaluation des risques sanitaires et le rôle de la surveillance atmosphérique",
+      "Choisir les équipements de mesure adaptés et élaborer une stratégie d'échantillonnage appropriée",
+      "Présenter et interpréter les résultats d'exposition pour l'évaluation des risques sanitaires et la conformité réglementaire",
     ],
     prerequisites: [
       "Connaissances de base en hygiène du travail (type OHTA201) ou expérience pratique en SST / chimie industrielle.",
     ],
     certification_info:
-      "Module intermédiaire OBLIGATOIRE (1/4) dans le cadre du parcours d'éligibilité au diplôme international ICertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
+      "Module intermédiaire OBLIGATOIRE (1/4) dans le cadre du parcours d'éligibilité au certificat international iCertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000503",
     code: "OHTA503",
     slug: "ohta503-metrologie-du-bruit-et-ses-effets-sur-la-sante",
-    title: "Métrologie du Bruit et ses effets sur la santé",
+    title: "Mesure du bruit et ses effets sur la santé",
     subtitle:
-      "Évaluation acoustique, sonométrie, dosimétrie, effets auditifs et programme de préservation de l'audition en milieu professionnel.",
+      "Principes physiques du bruit, évaluation des expositions par sonométrie/dosimétrie et mesures de maîtrise en milieu de travail.",
     description:
-      "Le module OHTA503 approfondit la physique du son, l'anatomie et la physiologie de l'audition, l'utilisation professionnelle des sonomètres intégrateurs et des dosimètres de bruit, ainsi que l'élaboration de plans d'action techniques et organisationnels pour réduire l'exposition sonore.",
+      "Ce module couvre les principes physiques du bruit, ainsi que la nature des risques liés au bruit au travail et leurs effets sur la santé et le bien-être. Il aborde aussi la reconnaissance des situations d'exposition au bruit, leur évaluation et les mesures de maîtrise du bruit en milieu de travail.",
     level: "Intermédiaire",
     ohta_track_type: "core_mandatory",
+    price_xof: 350000,
     objectives: [
-      "Maîtriser les grandeurs acoustiques (dB(A), dB(C), Lep,d, niveaux de crête et spectres fréquentiels)",
-      "Réaliser des mesurages de bruit conformes par sonométrie et dosimétrie individuelle",
-      "Évaluer les risques de surdité professionnelle et les effets extra-auditifs du bruit",
-      "Définir des solutions techniques d'insonorisation et sélectionner les protecteurs individuels contre le bruit (PICB)",
+      "Décrire les conséquences sur la santé et le bien-être d'une exposition excessive au bruit",
+      "Comprendre la mesure du bruit (y compris la dosimétrie) par rapport aux normes en vigueur",
+      "Réaliser des études sur le lieu de travail afin d'évaluer les risques liés au bruit",
+      "Conseiller sur la nécessité de mesures de maîtrise et sur les moyens à mettre en œuvre, y compris les EPI",
+      "Comprendre et conseiller en matière d'évaluation du bruit dans l'environnement et connaître les normes actuelles",
     ],
     prerequisites: [
       "Notions fondamentales en hygiène du travail et calculs scientifiques de base.",
     ],
     certification_info:
-      "Module intermédiaire OBLIGATOIRE (2/4) dans le cadre du parcours d'éligibilité au diplôme international ICertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
+      "Module intermédiaire OBLIGATOIRE (2/4) dans le cadre du parcours d'éligibilité au certificat international iCertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000505",
@@ -290,57 +348,62 @@ export const INITIAL_COURSES: Course[] = [
     slug: "ohta505-controle-des-substances-dangereuses",
     title: "Contrôle des substances dangereuses",
     subtitle:
-      "Ingénierie de la prévention, ventilation industrielle, captage à la source et maîtrise opérationnelle des agents chimiques.",
+      "Mécanismes d'exposition, hiérarchie des mesures de maîtrise, ventilation locale par aspiration et programmes EPI.",
     description:
-      "Le module OHTA505 porte sur la mise en œuvre concrète de la hiérarchie des mesures de prévention face aux risques chimiques : substitution, modification des procédés, confinement, conception et vérification des systèmes de ventilation locale par aspiration (VLA) et gestion des équipements de protection respiratoire.",
+      "Ce module décrit les mécanismes d'exposition aux substances dangereuses en milieu de travail. Il approfondit la connaissance des méthodes et des technologies disponibles pour maîtriser les expositions et réduire les risques pour la santé.",
     level: "Intermédiaire",
     ohta_track_type: "core_mandatory",
+    price_xof: 350000,
     objectives: [
-      "Appliquer les principes de prévention intrinsèque et de maîtrise technique des émissions",
-      "Évaluer l'efficacité des hottes, sorbonnes et réseaux de ventilation locale par aspiration (VLA)",
-      "Mesurer les vitesses d'air, débits et pressions statiques pour diagnostiquer une installation",
-      "Mettre en place un programme structuré de protection respiratoire et d'essais d'ajustement",
+      "Choisir des stratégies de maîtrise et optimiser les solutions de maîtrise des contaminants atmosphériques selon la hiérarchie des mesures de maîtrise",
+      "Expliquer la notion de « maîtrise adéquate » pour les expositions individuelles et la conception des lieux de travail et procédés",
+      "Décrire les éléments d'un système de ventilation locale par aspiration (captage à la source), ses limites et effectuer les mesures de vérification",
+      "Approfondir l'utilisation efficace des programmes d'équipements de protection individuelle (EPI)",
+      "Reconnaître l'impact des mesures de maîtrise sur les autres risques professionnels et adopter une approche globale",
     ],
     prerequisites: [
       "Connaissances en hygiène industrielle (OHTA201 ou OHTA501 recommandé).",
     ],
     certification_info:
-      "Module intermédiaire OBLIGATOIRE (3/4) dans le cadre du parcours d'éligibilité au diplôme international ICertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
+      "Module intermédiaire OBLIGATOIRE (3/4) dans le cadre du parcours d'éligibilité au certificat international iCertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000507",
     code: "OHTA507",
     slug: "ohta507-effets-des-substances-dangereuses-sur-la-sante",
-    title: "Effets des substances dangereuses sur la santé",
+    title: "Les effets des substances dangereuses sur la santé",
     subtitle:
-      "Toxicologie industrielle, relations dose-effet, organes cibles, surveillance biologique et évaluation des risques sanitaires.",
+      "Principes de toxicologie, physiologie, organes cibles, toxicocinétique et interprétation épidémiologique.",
     description:
-      "Le module OHTA507 étudie le devenir des substances toxiques dans l'organisme (absorption, distribution, métabolisme, excrétion), leurs effets aigus et chroniques sur les principaux organes cibles, ainsi que l'articulation entre métrologie atmosphérique, surveillance biologique de l'exposition (SBE) et surveillance médicale.",
+      "Ce module rappelle les principes de base de la toxicologie, de la physiologie et de l'épidémiologie. Il donne ainsi les rudiments nécessaires pour identifier les substances chimiques dangereuses pour la santé au travail et leurs effets nocifs sur les organes cibles.",
     level: "Intermédiaire",
     ohta_track_type: "core_mandatory",
+    price_xof: 350000,
     objectives: [
-      "Comprendre les mécanismes toxicocinétiques et toxicodynamiques des xénobiotiques",
-      "Identifier les effets pathologiques sur les systèmes respiratoire, nerveux, hépatique, rénal et cutané",
-      "Exploiter les données toxicologiques, fiches de données de sécurité (FDS) et valeurs limites biologiques",
-      "Interpréter les résultats d'évaluation des risques chimiques pour orienter la prévention médicale et technique",
+      "Définir les termes toxicologiques couramment utilisés",
+      "Connaître les principales voies de pénétration des substances dangereuses dans l'organisme et les facteurs influençant absorption, distribution, stockage et élimination",
+      "Savoir où trouver des informations fiables sur les substances et procédés dangereux",
+      "Comprendre les principaux organes cibles touchés par les substances dangereuses au travail et les effets toxiques courants",
+      "Interpréter les résultats d'études épidémiologiques",
     ],
     prerequisites: [
       "Connaissances de base en hygiène du travail ou en sciences de la santé / sécurité industrielle.",
     ],
     certification_info:
-      "Module intermédiaire OBLIGATOIRE (4/4) dans le cadre du parcours d'éligibilité au diplôme international ICertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
+      "Module intermédiaire OBLIGATOIRE (4/4) dans le cadre du parcours d'éligibilité au certificat international iCertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000502",
     code: "OHTA502",
     slug: "ohta502-ambiances-thermiques",
-    title: "Ambiances thermiques",
+    title: "L'environnement thermique",
     subtitle:
-      "Évaluation de la contrainte thermique (chaleur et froid), indices WBGT, thermorégulation et prévention en climat chaud ou froid.",
+      "Ambiances thermiques et effets sur les personnes, indice WBGT, thermorégulation et maîtrise de la contrainte thermique.",
     description:
-      "Particulièrement pertinent pour le contexte climatique et minier d'Afrique de l'Ouest, le module OHTA502 couvre l'équilibre thermique du corps humain, la mesure des paramètres environnementaux (température sèche, humide, globe noir, vitesse de l'air), le calcul de l'indice WBGT et l'organisation sécurisée du travail à la chaleur ou au froid.",
+      "Ce module optionnel couvre les ambiances thermiques et leurs effets sur les personnes, ainsi que l'évaluation et la maîtrise des risques liés à la contrainte thermique (chaleur et froid) en milieu industriel et minier.",
     level: "Intermédiaire",
     ohta_track_type: "intermediate_optional",
+    price_xof: 350000,
     objectives: [
       "Analyser les mécanismes physiologiques de thermorégulation et les pathologies liées à la chaleur et au froid",
       "Utiliser l'instrumentation de mesure thermique et déterminer l'indice WBGT et l'astreinte thermique",
@@ -351,30 +414,32 @@ export const INITIAL_COURSES: Course[] = [
       "Connaissances fondamentales en hygiène du travail ou prévention SST.",
     ],
     certification_info:
-      "Module intermédiaire OPTIONNEL admissible pour le parcours ICertOHTA (2 modules optionnels requis en complément des 4 modules obligatoires).",
+      "Module intermédiaire AU CHOIX admissible pour le parcours iCertOHTA (2 modules au choix requis en complément des 4 obligatoires).",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000504",
     code: "OHTA504",
     slug: "ohta504-amiante-et-autres-particules-fibreuses",
-    title: "L'amiante et autres particules fibreuses",
+    title: "L'amiante",
     subtitle:
-      "Identification des matériaux amiantés, prélèvement sur filtre, microscopie de comptage des fibres et gestion des chantiers.",
+      "Amiante et fibres minérales artificielles : repérage, confinement, prélèvement d'air, microscopie et contrôles de restitution.",
     description:
-      "Le module OHTA504 traite des risques sanitaires graves liés à l'inhalation des fibres d'amiante et des fibres minérales artificielles (FMA). Il détaille le repérage dans les bâtiments et installations industrielles, les méthodes normalisées d'échantillonnage et de comptage des fibres, ainsi que les procédures strictes de confinement et de décontamination.",
+      "Ce module optionnel couvre l'amiante et les autres fibres, dont les fibres minérales artificielles, les mécanismes d'exposition professionnelle à ces fibres, leurs risques pour la santé, ainsi que les moyens d'évaluation et de maîtrise. Il s'adresse aussi bien aux consultants amiante qu'aux professionnels de la santé au travail.",
     level: "Intermédiaire",
     ohta_track_type: "intermediate_optional",
+    price_xof: 350000,
     objectives: [
-      "Distinguer les différents types d'amiante (chrysotile, amphiboles) et autres fibres industrielles",
-      "Mettre en œuvre les stratégies de repérage, de prélèvement d'air et de préparation d'échantillons",
-      "Comprendre les méthodes d'analyse et de comptage des fibres (MOCP, MEB, MET)",
-      "Contrôler les confinements, dépressions, sas de décontamination et déchets sur chantier amiante",
+      "Réaliser des repérages amiante : prélèvement d'échantillons, identification des types d'amiante par techniques microscopiques et exigences de sécurité",
+      "Reconnaître et appliquer les bonnes pratiques pour les zones confinées lors du désamiantage et les unités de décontamination",
+      "Comprendre les principes des contrôles de restitution et les techniques d'évaluation après désamiantage",
+      "Réaliser des prélèvements d'air pour déterminer les concentrations de fibres selon des procédures reconnues (y compris comptage au microscope)",
+      "Conseiller sur la gestion sûre de l'amiante dans les bâtiments conformément aux bonnes pratiques",
     ],
     prerequisites: [
       "Notions de métrologie des polluants atmosphériques (OHTA501 recommandé).",
     ],
     certification_info:
-      "Module intermédiaire OPTIONNEL admissible pour le parcours ICertOHTA (2 modules optionnels requis en complément des 4 modules obligatoires).",
+      "Module intermédiaire AU CHOIX admissible pour le parcours iCertOHTA (2 modules au choix requis en complément des 4 obligatoires).",
   }),
   createOhtaCourse({
     id: "10000000-0000-0000-0000-000000000506",
@@ -382,22 +447,24 @@ export const INITIAL_COURSES: Course[] = [
     slug: "ohta506-essentiel-de-l-ergonomie",
     title: "L'essentiel de l'ergonomie",
     subtitle:
-      "Analyse des situations de travail, prévention des troubles musculo-squelettiques (TMS), manutention et conception des postes.",
+      "Introduction à l'ergonomie, prévention des TMS, manutention manuelle et conception ergonomique des postes et équipements.",
     description:
-      "Le module OHTA506 permet d'acquérir les outils méthodologiques d'évaluation des facteurs de risque biomécaniques, environnementaux et organisationnels. Il prépare les préventeurs à analyser les postures, les efforts répétitifs, la manutention manuelle de charges et l'aménagement des postes industriels et de bureau.",
+      "Ce module est une introduction à l'ergonomie (troubles musculosquelettiques, manutention manuelle, etc.). Il présente les principes de la conception ergonomique du travail, des équipements et des lieux de travail, en tenant compte des aspects sociaux et juridiques.",
     level: "Intermédiaire",
     ohta_track_type: "intermediate_optional",
+    price_xof: 350000,
     objectives: [
-      "Identifier les facteurs de risque de troubles musculo-squelettiques (TMS) et de fatigue professionnelle",
-      "Utiliser des grilles d'évaluation ergonomique reconnues pour la manutention et le travail répétitif",
-      "Appliquer les données anthropométriques à la conception et à l'adaptation des postes de travail",
-      "Formuler des recommandations ergonomiques durables alliant santé des opérateurs et efficacité",
+      "Optimiser l'efficience et l'efficacité des activités en milieu de travail grâce à des solutions ergonomiques",
+      "Comprendre les évaluations des risques ergonomiques et les mesures de maîtrise appropriées",
+      "Comprendre les causes des troubles musculosquelettiques des membres supérieurs et les moyens de les réduire",
+      "Comprendre l'influence de l'aménagement des postes de travail et de la conception des équipements",
+      "Prendre en compte les aspects environnementaux d'une bonne conception ergonomique",
     ],
     prerequisites: [
       "Aucun prérequis technique strict ; expérience en prévention SST souhaitée.",
     ],
     certification_info:
-      "Module intermédiaire OPTIONNEL admissible pour le parcours ICertOHTA (2 modules optionnels requis en complément des 4 modules obligatoires).",
+      "Module intermédiaire AU CHOIX admissible pour le parcours iCertOHTA (2 modules au choix requis en complément des 4 obligatoires).",
   }),
 ];
 
@@ -569,19 +636,19 @@ export const INITIAL_QUIZZES: Quiz[] = INITIAL_COURSES.map((course) => ({
 export const INITIAL_WEBINARS: Webinar[] = [
   {
     id: "20000000-0000-0000-0000-000000000001",
-    slug: "webinaire-strategie-metrologie-poussieres-secteur-minier",
-    title:
-      "Stratégies de métrologie des poussières et silice cristalline en milieu minier et industriel",
+    slug: "qualite-et-confort-de-l-environnement-interieur-kaya-2026",
+    title: "Qualité et confort de l'environnement intérieur",
     description:
-      "Webinaire technique animé par EHS LYNX AFRIK consacré aux bonnes pratiques de prélèvement atmosphérique, au choix des cyclones et à la maîtrise de l'exposition aux poussières alvéolaires.",
-    topic: "Métrologie & Hygiène Industrielle",
-    speaker_name: "Équipe Technique EHS LYNX AFRIK",
-    speaker_title: "Spécialistes en Hygiène Industrielle & Environnementale",
-    cover_image_url: "/images/logo-ehslynxafrik-compact.png",
-    scheduled_at: undefined, // Renseigné et modifiable par l'administrateur sans calendrier fictif imposé
+      "Conférence présentée dans le cadre des 72 Heures de la Prévention des Risques Professionnels – 16e Édition (Kaya, 25–27 novembre 2026) sur le thème « Qualité de vie et conditions de travail : quelles opportunités pour les entreprises ? ».",
+    topic: "72h Prévention des Risques Professionnels (16e Édition)",
+    speaker_name: "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA",
+    speaker_title:
+      "Instructeur principal Programme iCertOHTA – Zone Afrique francophone | Ambassadeur plénipotentiaire d'AIHA",
+    cover_image_url: "/images/dionibe-some.png",
+    scheduled_at: "2026-11-25T09:00:00.000Z",
     timezone: "Africa/Ouagadougou",
     duration_minutes: 90,
-    max_capacity: 100,
+    max_capacity: 150,
     seats_taken: 0,
     is_free: true,
     price_xof: 0,
@@ -592,14 +659,38 @@ export const INITIAL_WEBINARS: Webinar[] = [
   },
   {
     id: "20000000-0000-0000-0000-000000000002",
+    slug: "evaluation-environnements-de-travail-nouvelles-technologies-2026",
+    title:
+      "Évaluation des environnements de travail : Nouvelles technologies de mesure des expositions professionnelles",
+    description:
+      "Communication présentée à l'occasion de la 1ère Rencontre Internationale en Santé et Sécurité au Travail / 12e Congrès National de Médecine du Travail (STMT / OIT).",
+    topic: "Rencontre Internationale SST & Congrès Médecine du Travail",
+    speaker_name: "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA",
+    speaker_title:
+      "Consultant et formateur principal EHS LYNX | Spécialiste en analyse de données d'expositions professionnelles (AIHA EDA)",
+    cover_image_url: "/images/dionibe-some.png",
+    scheduled_at: "2026-10-29T10:00:00.000Z",
+    timezone: "Africa/Ouagadougou",
+    duration_minutes: 90,
+    max_capacity: 150,
+    seats_taken: 0,
+    is_free: true,
+    price_xof: 0,
+    status: "published",
+    zoom_meeting_url: "https://zoom.us/j/ehslynx-webinaire-2",
+    zoom_meeting_passcode: "LYNX2026",
+    created_at: NOW,
+  },
+  {
+    id: "20000000-0000-0000-0000-000000000003",
     slug: "atelier-pratique-contraintes-thermiques-wbgt-afrique-ouest",
     title:
       "Atelier spécialisé : Évaluation de la contrainte thermique (WBGT) et plan de prévention fortes chaleurs",
     description:
       "Session interactive approfondie sur le mesurage des ambiances thermiques chaudes, l'acclimatation des travailleurs et l'organisation sécurisée des chantiers exposés.",
     topic: "Ambiances Physiques & SST",
-    speaker_name: "Dionibé SOMÉ, CIH, CSP, CPH",
-    speaker_title: "CEO - EHS LYNX | Directeur Programme iCertOHTA",
+    speaker_name: "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA",
+    speaker_title: "Manager Général & Formateur Principal EHS LYNX AFRIK",
     cover_image_url: "/images/dionibe-some.png",
     scheduled_at: undefined,
     timezone: "Africa/Ouagadougou",
@@ -609,7 +700,7 @@ export const INITIAL_WEBINARS: Webinar[] = [
     is_free: false,
     price_xof: 25000,
     status: "published",
-    zoom_meeting_url: "https://zoom.us/j/ehslynx-webinaire-2",
+    zoom_meeting_url: "https://zoom.us/j/ehslynx-webinaire-3",
     zoom_meeting_passcode: "WBGT2026",
     created_at: NOW,
   },

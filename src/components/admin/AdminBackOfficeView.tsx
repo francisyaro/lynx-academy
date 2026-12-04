@@ -113,14 +113,39 @@ export function AdminBackOfficeView({
   >("Hybride");
   const [sessionMaxSeats, setSessionMaxSeats] = useState(25);
 
-  // Formulaire Formateur initial
-  const primaryInstructor = instructors[0];
-  const [instName, setInstName] = useState(primaryInstructor?.full_name || "");
-  const [instTitle, setInstTitle] = useState(primaryInstructor?.title || "");
-  const [instQuals, setInstQuals] = useState(
-    primaryInstructor?.qualifications || ""
+  // Formulaire Équipe Pédagogique (Formateurs)
+  const [selectedInstructorId, setSelectedInstructorId] = useState(
+    instructors[0]?.id || ""
   );
-  const [instBio, setInstBio] = useState(primaryInstructor?.full_bio || "");
+  const currentInstructor =
+    instructors.find((i) => i.id === selectedInstructorId) || instructors[0];
+  const [instName, setInstName] = useState(currentInstructor?.full_name || "");
+  const [instTitle, setInstTitle] = useState(currentInstructor?.title || "");
+  const [instQuals, setInstQuals] = useState(
+    currentInstructor?.qualifications || ""
+  );
+  const [instBio, setInstBio] = useState(currentInstructor?.full_bio || "");
+  const [instPhotoUrl, setInstPhotoUrl] = useState(
+    currentInstructor?.photo_url || ""
+  );
+  const [instLinkedin, setInstLinkedin] = useState(
+    currentInstructor?.linkedin_url || ""
+  );
+  const [instEmail, setInstEmail] = useState(currentInstructor?.email || "");
+
+  function handleSelectInstructor(id: string) {
+    setSelectedInstructorId(id);
+    const found = instructors.find((i) => i.id === id);
+    if (found) {
+      setInstName(found.full_name);
+      setInstTitle(found.title);
+      setInstQuals(found.qualifications);
+      setInstBio(found.full_bio);
+      setInstPhotoUrl(found.photo_url || "");
+      setInstLinkedin(found.linkedin_url || "");
+      setInstEmail(found.email || "");
+    }
+  }
 
   // Formulaire CMS Site Public
   const [heroTitle, setHeroTitle] = useState(siteSettings.hero_title);
@@ -898,26 +923,47 @@ export function AdminBackOfficeView({
         </div>
       )}
 
-      {/* 15.5 FORMATEUR RÉFÉRENT */}
-      {section === "instructors" && primaryInstructor && (
+      {/* 15.5 ÉQUIPE PÉDAGOGIQUE / FORMATEURS */}
+      {section === "instructors" && currentInstructor && (
         <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm max-w-3xl space-y-5">
           <h2 className="text-xl font-extrabold text-slate-900">
-            Configuration du Formateur Référent (associé aux 8 modules OHTA)
+            Gestion de l&apos;Équipe Pédagogique ({instructors.length} formateurs)
           </h2>
+
+          <div>
+            <label className="block text-xs font-bold text-slate-700 mb-1.5">
+              Sélectionner un formateur à modifier :
+            </label>
+            <select
+              value={currentInstructor.id}
+              onChange={(e) => handleSelectInstructor(e.target.value)}
+              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-slate-50 font-semibold"
+            >
+              {instructors.map((inst) => (
+                <option key={inst.id} value={inst.id}>
+                  {inst.full_name} — {inst.title}
+                </option>
+              ))}
+            </select>
+          </div>
+
           <form
             onSubmit={(e) => {
               e.preventDefault();
               postAdminAction(
                 {
                   action: "update_instructor",
-                  instructorId: primaryInstructor.id,
+                  instructorId: currentInstructor.id,
                   full_name: instName,
                   title: instTitle,
                   qualifications: instQuals,
                   short_bio: instBio,
                   full_bio: instBio,
+                  photo_url: instPhotoUrl || undefined,
+                  linkedin_url: instLinkedin || undefined,
+                  email: instEmail || undefined,
                 },
-                "Fiche du formateur mise à jour sur l'ensemble des modules."
+                `Fiche de ${instName} mise à jour avec succès.`
               );
             }}
             className="space-y-4 text-xs sm:text-sm"
@@ -969,6 +1015,44 @@ export function AdminBackOfficeView({
                 onChange={(e) => setInstBio(e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300"
               />
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label className="block font-bold text-slate-700 mb-1">
+                  URL Photo de profil
+                </label>
+                <input
+                  type="text"
+                  value={instPhotoUrl}
+                  onChange={(e) => setInstPhotoUrl(e.target.value)}
+                  placeholder="/images/photo.png"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-300"
+                />
+              </div>
+              <div>
+                <label className="block font-bold text-slate-700 mb-1">
+                  Lien LinkedIn
+                </label>
+                <input
+                  type="url"
+                  value={instLinkedin}
+                  onChange={(e) => setInstLinkedin(e.target.value)}
+                  placeholder="https://linkedin.com/in/..."
+                  className="w-full px-3 py-2 rounded-xl border border-slate-300"
+                />
+              </div>
+              <div>
+                <label className="block font-bold text-slate-700 mb-1">
+                  E-mail de contact
+                </label>
+                <input
+                  type="text"
+                  value={instEmail}
+                  onChange={(e) => setInstEmail(e.target.value)}
+                  placeholder="info@ehslynx.com"
+                  className="w-full px-3 py-2 rounded-xl border border-slate-300"
+                />
+              </div>
             </div>
             <button
               type="submit"

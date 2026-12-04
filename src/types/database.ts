@@ -85,6 +85,8 @@ export interface Instructor {
   full_bio: string;
   expertise_areas: string[];
   photo_url?: string;
+  linkedin_url?: string;
+  email?: string;
   is_active: boolean;
   updated_at: string;
 }
@@ -387,6 +389,7 @@ export interface NewsPost {
 
 export interface SiteSettings {
   id: "global";
+  motto: string;
   hero_title: string;
   hero_subtitle: string;
   hero_primary_cta: string;
