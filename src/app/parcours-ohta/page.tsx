@@ -28,17 +28,12 @@ export default function ParcoursOhtaPage() {
           <div className="space-y-3 max-w-3xl">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-cyan-300 text-xs font-bold">
               <Award className="w-4 h-4" />
-              Filière Internationale en Hygiène du Travail
+              Filière Internationale en Hygiène Industrielle
             </span>
             <h1 className="text-3xl sm:text-4xl font-extrabold">
-              Comprendre les Modules OHTA et l&apos;Éligibilité au Parcours
-              International ICertOHTA
+              Aperçu du programme iCertOHTA - International Certificate in
+              Occupational Hygiene
             </h1>
-            <p className="text-violet-100 text-sm sm:text-base leading-relaxed">
-              LYNX ACADEMY (EHS LYNX AFRIK) dispense les huit (8) modules du
-              catalogue initial et accompagne les professionnels dans la
-              préparation rigoureuse des qualifications en hygiène du travail.
-            </p>
           </div>
           <div className="bg-white p-4 rounded-2xl shrink-0 self-start">
             <img
