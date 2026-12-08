@@ -1,12 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import {
-  ArrowRight,
-  Award,
-  CheckCircle2,
-  ShieldCheck,
-  Target,
-} from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 import { getDb } from "@/lib/db/store";
 
 export default function AProposPage() {
@@ -16,67 +10,18 @@ export default function AProposPage() {
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
-      <div className="bg-gradient-to-br from-[#1e0b45] via-[#4c1d95] to-[#0f172a] rounded-3xl p-8 sm:p-12 text-white grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div className="lg:col-span-8 space-y-4">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-cyan-300 text-xs font-bold">
-            <ShieldCheck className="w-4 h-4" />
-            {settings.motto || "Labor - Disciplina - Honestas"}
-          </span>
-          <h1 className="text-3xl sm:text-4xl font-extrabold">
-            LYNX ACADEMY — La plate-forme d&apos;excellence de formation et
-            d&apos;information en hygiène industrielle et environnementale
-          </h1>
-          <p className="text-violet-100 leading-relaxed text-sm sm:text-base">
-            {settings.institution_presentation}
-          </p>
-        </div>
-        <div className="lg:col-span-4 bg-white rounded-2xl p-6 flex flex-col items-center gap-4 text-center text-slate-900">
-          <img
-            src="/images/logo-ehslynxafrik-compact.png"
-            alt="Logo EHS LYNX AFRIK"
-            className="h-20 w-auto object-contain"
-          />
-          <div className="text-xs font-bold text-emerald-800 uppercase tracking-wider">
-            Hygiène Industrielle &amp; Environnementale
-          </div>
-          <p className="text-xs text-slate-600">{settings.contact_address}</p>
-        </div>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3 shadow-sm">
-          <Target className="w-8 h-8 text-[#5b21b6]" />
-          <h2 className="text-lg font-extrabold text-slate-900">
-            Notre Vocation
-          </h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Faciliter l&apos;accès à la formation professionnelle de haut niveau
-            en hygiène industrielle, métrologie des expositions et hygiène
-            environnementale au Burkina Faso et en Afrique francophone.
-          </p>
-        </div>
-
-        <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3 shadow-sm">
-          <Award className="w-8 h-8 text-cyan-600" />
-          <h2 className="text-lg font-extrabold text-slate-900">
-            Rigueur &amp; Intégrité Pédagogique
-          </h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Dispense des 8 modules du catalogue OHTA dans le strict respect des
-            règles d&apos;évaluation et de certification internationales.
-          </p>
-        </div>
-
-        <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3 shadow-sm">
-          <CheckCircle2 className="w-8 h-8 text-emerald-700" />
-          <h2 className="text-lg font-extrabold text-slate-900">
-            Accompagnement des Entreprises
-          </h2>
-          <p className="text-sm text-slate-600 leading-relaxed">
-            Formations inter-entreprises, sessions sur site industriel ou minier,
-            évaluation des risques d&apos;expositions professionnelles et conseil.
-          </p>
-        </div>
+      <div className="bg-gradient-to-br from-[#1e0b45] via-[#4c1d95] to-[#0f172a] rounded-3xl p-8 sm:p-12 text-white space-y-4">
+        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-cyan-300 text-xs font-bold">
+          <ShieldCheck className="w-4 h-4" />
+          {settings.motto || "Labor - Disciplina - Honestas"}
+        </span>
+        <h1 className="text-3xl sm:text-4xl font-extrabold max-w-4xl">
+          LYNX ACADEMY — La plate-forme d&apos;excellence de formation et
+          d&apos;information en hygiène industrielle et environnementale
+        </h1>
+        <p className="text-violet-100 leading-relaxed text-sm sm:text-base max-w-4xl">
+          {settings.institution_presentation}
+        </p>
       </div>
 
       <section className="space-y-6">
