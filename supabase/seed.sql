@@ -23,9 +23,9 @@ INSERT INTO site_settings (
   'EHS LYNX AFRIK accompagne les entreprises, les industries et les spécialistes du Burkina Faso et d''Afrique francophone dans l''évaluation et la maîtrise des expositions industrielles et environnementales.',
   '02 BP 5922 Ouagadougou 02, Burkina Faso',
   'info@ehslynx.com',
-  '+226 05 18 18 81',
+  '+226 05 18 18 81 / +226 63 62 71 71',
   '+1 646 269 8937',
-  '{"linkedin": "https://linkedin.com", "facebook": "https://facebook.com", "youtube": "https://youtube.com"}'::jsonb
+  '{"linkedin": "https://www.linkedin.com/company/ehs-lynx-afrik/", "facebook": "https://web.facebook.com/EhsLynxAfrik", "youtube": "https://www.youtube.com/@EHSLYNX"}'::jsonb
 ) ON CONFLICT (id) DO NOTHING;
 
 -- Formateur référent officiel : Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA + Équipe Pédagogique

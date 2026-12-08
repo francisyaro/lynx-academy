@@ -46,21 +46,41 @@ export default function ContactPage() {
             <div className="flex items-start gap-3">
               <MapPin className="w-5 h-5 text-[#5b21b6] shrink-0 mt-0.5" />
               <div>
-                <div className="font-bold text-slate-900">Adresse postale</div>
+                <div className="font-bold text-slate-900">
+                  Adresse &amp; Localisation
+                </div>
                 <div>02 BP 5922 Ouagadougou 02, Burkina Faso</div>
+                <a
+                  href="https://maps.app.goo.gl/PJ5CuxK676uXZ2CBA?g_st=iwb"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-xs font-bold text-[#5b21b6] hover:underline inline-block mt-1"
+                >
+                  Ouvrir sur Google Maps →
+                </a>
               </div>
             </div>
 
             <div className="flex items-start gap-3">
               <Mail className="w-5 h-5 text-cyan-600 shrink-0 mt-0.5" />
-              <div>
-                <div className="font-bold text-slate-900">Courriel officiel</div>
-                <a
-                  href="mailto:info@ehslynx.com"
-                  className="text-[#5b21b6] font-semibold hover:underline"
-                >
-                  info@ehslynx.com
-                </a>
+              <div className="space-y-1">
+                <div className="font-bold text-slate-900">Courriels officiels</div>
+                <div>
+                  <a
+                    href="mailto:info@ehslynx.com"
+                    className="text-[#5b21b6] font-semibold hover:underline"
+                  >
+                    info@ehslynx.com
+                  </a>
+                </div>
+                <div>
+                  <a
+                    href="mailto:dsome.ehslynx@gmail.com"
+                    className="text-[#5b21b6] font-semibold hover:underline"
+                  >
+                    dsome.ehslynx@gmail.com
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -70,9 +90,36 @@ export default function ContactPage() {
                 <div className="font-bold text-slate-900">
                   Téléphone &amp; WhatsApp
                 </div>
-                <div>Burkina Faso : +226 05 18 18 81</div>
+                <div>Burkina Faso : +226 05 18 18 81 / +226 63 62 71 71</div>
                 <div>International : +1 646 269 8937</div>
               </div>
+            </div>
+
+            <div className="pt-3 border-t border-slate-100 flex flex-wrap gap-3 text-xs font-bold">
+              <a
+                href="https://web.facebook.com/EhsLynxAfrik"
+                target="_blank"
+                rel="noreferrer"
+                className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-violet-50 hover:text-[#5b21b6]"
+              >
+                Facebook
+              </a>
+              <a
+                href="https://www.linkedin.com/company/ehs-lynx-afrik/"
+                target="_blank"
+                rel="noreferrer"
+                className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-violet-50 hover:text-[#5b21b6]"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="https://www.youtube.com/@EHSLYNX"
+                target="_blank"
+                rel="noreferrer"
+                className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-violet-50 hover:text-[#5b21b6]"
+              >
+                YouTube
+              </a>
             </div>
           </div>
         </div>

@@ -115,20 +115,42 @@ export function Footer({ settings }: FooterProps) {
             <ul className="space-y-3 text-sm text-violet-100">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-cyan-400 shrink-0 mt-1" />
-                <span>{settings.contact_address}</span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-cyan-400 shrink-0" />
-                <a
-                  href={`mailto:${settings.contact_email}`}
-                  className="hover:text-cyan-300 transition"
-                >
-                  {settings.contact_email}
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-cyan-400 shrink-0" />
                 <div>
+                  <div>{settings.contact_address}</div>
+                  <a
+                    href="https://maps.app.goo.gl/PJ5CuxK676uXZ2CBA?g_st=iwb"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs text-cyan-300 hover:underline inline-block mt-0.5"
+                  >
+                    Voir la localisation Google Maps →
+                  </a>
+                </div>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Mail className="w-4 h-4 text-cyan-400 shrink-0 mt-1" />
+                <div className="space-y-0.5">
+                  <div>
+                    <a
+                      href={`mailto:${settings.contact_email}`}
+                      className="hover:text-cyan-300 transition"
+                    >
+                      {settings.contact_email}
+                    </a>
+                  </div>
+                  <div>
+                    <a
+                      href="mailto:dsome.ehslynx@gmail.com"
+                      className="hover:text-cyan-300 transition"
+                    >
+                      dsome.ehslynx@gmail.com
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-cyan-400 shrink-0 mt-1" />
+                <div className="space-y-0.5">
                   <div>Burkina / WhatsApp : {settings.contact_phone_bf}</div>
                   <div className="text-xs text-violet-300">
                     International : {settings.contact_phone_int}

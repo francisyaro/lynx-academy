@@ -27,15 +27,15 @@ export const INITIAL_SITE_SETTINGS: SiteSettings = {
     "EHS LYNX AFRIK est un cabinet et organisme de référence spécialisé en hygiène industrielle et hygiène environnementale au Burkina Faso et en Afrique francophone. À travers LYNX ACADEMY, nous accompagnons les entreprises minières, industrielles, énergétiques et de services ainsi que les spécialistes dans le renforcement opérationnel des compétences et la maîtrise des expositions professionnelles et environnementales.",
   contact_address: "02 BP 5922 Ouagadougou 02, Burkina Faso",
   contact_email: "info@ehslynx.com",
-  contact_phone_bf: "+226 05 18 18 81",
+  contact_phone_bf: "+226 05 18 18 81 / +226 63 62 71 71",
   contact_phone_int: "+1 646 269 8937",
   cancellation_policy:
     "Toute demande d'annulation ou de report d'inscription doit être formulée par écrit à info@ehslynx.com avant l'ouverture de la session. Les modalités de report sur une session ultérieure ou de remboursement s'appliquent conformément aux Conditions Générales de Vente d'EHS LYNX AFRIK.",
   social_links: {
-    facebook: "https://facebook.com",
-    linkedin: "https://linkedin.com",
+    facebook: "https://web.facebook.com/EhsLynxAfrik",
+    linkedin: "https://www.linkedin.com/company/ehs-lynx-afrik/",
     twitter: "https://x.com",
-    youtube: "https://youtube.com",
+    youtube: "https://www.youtube.com/@EHSLYNX",
   },
   updated_at: NOW,
 };
