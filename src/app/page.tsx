@@ -169,22 +169,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5.1.2 SECTION FORMATIONS À LA UNE */}
+      {/* 5.1.2 SECTION CATALOGUE DES FORMATIONS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#5b21b6]">
-              Catalogue officiel LYNX ACADEMY
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-              Formations professionnelles à la une
-            </h2>
-            <p className="text-slate-600 text-sm sm:text-base mt-1 max-w-2xl">
-              Développez une maîtrise opérationnelle de la métrologie des
-              substances dangereuses, du bruit, des ambiances thermiques et de
-              l&apos;ergonomie.
-            </p>
-          </div>
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#5b21b6]">
+            Catalogue officiel LYNX ACADEMY
+          </span>
           <Link
             href="/formations"
             className="inline-flex items-center gap-2 text-sm font-bold text-[#5b21b6] hover:text-[#4c1d95]"
@@ -210,151 +200,103 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5.1.3 SECTION PARCOURS OHTA & ICERTOHTA */}
+      {/* 5.1.3 SECTION LYNX ACADEMY MASTER CLASSES */}
       <section className="bg-white border-y border-slate-200 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="space-y-2 max-w-3xl">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-100 text-[#5b21b6] text-xs font-bold">
-                <Award className="w-4 h-4" />
-                Architecture officielle des 8 modules OHTA
+                <GraduationCap className="w-4 h-4" />
+                LYNX ACADEMY MASTER CLASSES
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                Structurez votre parcours en hygiène du travail et préparez
-                l&apos;éligibilité ICertOHTA
+                Master Classes en Hygiène Industrielle &amp; Hygiène Environnementale
               </h2>
               <p className="text-slate-600 text-sm sm:text-base">
-                Le parcours international <strong>ICertOHTA</strong> requiert la
-                validation officielle de <strong>six (6) modules intermédiaires admissibles</strong> :
-                les 4 modules intermédiaires obligatoires et au moins 2 modules
-                intermédiaires optionnels.
+                Conçues pour les professionnels des spécialités connexes
+                (ingénieurs QHSE, responsables environnement, cadres
+                industriels) afin de renforcer leurs compétences en hygiène
+                industrielle et déployer l&apos;approche pluridisciplinaire en
+                entreprise.
               </p>
             </div>
-            <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex items-center gap-4 shrink-0">
-              <img
-                src="/images/logo-ohta.png"
-                alt="Référence OHTA"
-                className="h-14 w-auto object-contain"
-              />
-              <div className="text-xs text-slate-600 max-w-[220px]">
-                <strong>Distinction réglementaire :</strong> L&apos;achat ou le
-                suivi d&apos;un module ne vaut pas délivrance automatique d&apos;un
-                certificat officiel OHTA.
-              </div>
-            </div>
+            <Link
+              href="/master-classes"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-bold bg-[#5b21b6] text-white hover:bg-[#4c1d95] transition shrink-0 self-start lg:self-auto"
+            >
+              Découvrir les Master Classes
+              <ArrowRight className="w-4 h-4 text-cyan-300" />
+            </Link>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Niveau Fondamental */}
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-6 space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="px-3 py-1 rounded-lg text-xs font-bold bg-emerald-700 text-white">
-                  Socle Fondamental
-                </span>
-                <span className="text-xs font-semibold text-emerald-800">
-                  1 module initial
-                </span>
-              </div>
-              <h3 className="text-lg font-bold text-slate-900">
-                Module d&apos;entrée dans la discipline
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Le module <strong>OHTA201</strong> pose les bases indispensables
-                en hygiène du travail. Conformément aux règles en vigueur, il ne
-                compte pas parmi les 6 modules intermédiaires exigés pour
-                ICertOHTA.
-              </p>
-              <div className="p-3.5 rounded-xl bg-white border border-emerald-200 flex items-center justify-between">
-                <div>
-                  <span className="text-xs font-extrabold text-emerald-800">
-                    OHTA201
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {/* Master Class 1 */}
+            <div className="rounded-2xl border-2 border-violet-200 bg-violet-50/40 p-6 sm:p-7 space-y-4 flex flex-col justify-between">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="px-3 py-1 rounded-lg text-xs font-bold bg-[#5b21b6] text-white">
+                    MASTER CLASS 1
                   </span>
-                  <div className="text-sm font-semibold text-slate-900">
-                    Principes fondamentaux de l&apos;hygiène du travail
-                  </div>
+                  <span className="text-xs font-semibold text-[#5b21b6]">
+                    Présentiel • 1 semaine (Théorie &amp; Pratique)
+                  </span>
                 </div>
-                <span className="text-xs font-bold text-slate-700">
-                  250 000 FCFA
-                </span>
+                <h3 className="text-xl font-extrabold text-slate-900">
+                  Les fondamentaux de l&apos;hygiène industrielle : Théorie et
+                  pratiques
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Maîtrisez les principes fondamentaux de l&apos;hygiène
+                  industrielle, la lecture des VLEP, l&apos;utilisation des TLV
+                  et BEI de l&apos;ACGIH, ainsi que l&apos;évaluation et la
+                  maîtrise des expositions aux agents chimiques et physiques.
+                </p>
               </div>
-            </div>
-
-            {/* 4 Modules Intermédiaires Obligatoires */}
-            <div className="rounded-2xl border border-violet-200 bg-violet-50/40 p-6 space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="px-3 py-1 rounded-lg text-xs font-bold bg-[#5b21b6] text-white">
-                  Tronc Commun Obligatoire
+              <div className="pt-3 border-t border-violet-200/70 flex items-center justify-between text-xs">
+                <span className="font-semibold text-slate-600">
+                  Inter-entreprises ou Intra-entreprise (15–20 participants)
                 </span>
-                <span className="text-xs font-semibold text-[#5b21b6]">
-                  4 modules exigés
-                </span>
-              </div>
-              <h3 className="text-lg font-bold text-slate-900">
-                Modules intermédiaires obligatoires
-              </h3>
-              <div className="space-y-2">
-                {[
-                  ["OHTA501", "Métrologie des substances dangereuses"],
-                  ["OHTA503", "Mesure du bruit et ses effets sur la santé"],
-                  ["OHTA505", "Contrôle des substances dangereuses"],
-                  ["OHTA507", "Les effets des substances dangereuses sur la santé"],
-                ].map(([code, title]) => (
-                  <div
-                    key={code}
-                    className="p-2.5 rounded-xl bg-white border border-violet-200 flex items-center justify-between text-xs"
-                  >
-                    <div>
-                      <strong className="text-[#5b21b6] mr-2">{code}</strong>
-                      <span className="text-slate-800 font-medium">{title}</span>
-                    </div>
-                    <span className="font-bold text-slate-600 shrink-0 ml-2">
-                      350 000 FCFA
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* 3 Modules Intermédiaires Optionnels */}
-            <div className="rounded-2xl border border-cyan-200 bg-cyan-50/40 p-6 space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="px-3 py-1 rounded-lg text-xs font-bold bg-cyan-700 text-white">
-                  Modules Optionnels Admissibles
-                </span>
-                <span className="text-xs font-semibold text-cyan-900">
-                  2 options minimum à valider
-                </span>
-              </div>
-              <h3 className="text-lg font-bold text-slate-900">
-                Spécialisations intermédiaires proposées
-              </h3>
-              <div className="space-y-2">
-                {[
-                  ["OHTA502", "L'environnement thermique"],
-                  ["OHTA504", "L'amiante"],
-                  ["OHTA506", "L'essentiel de l'ergonomie"],
-                ].map(([code, title]) => (
-                  <div
-                    key={code}
-                    className="p-2.5 rounded-xl bg-white border border-cyan-200 flex items-center justify-between text-xs"
-                  >
-                    <div>
-                      <strong className="text-cyan-800 mr-2">{code}</strong>
-                      <span className="text-slate-800 font-medium">{title}</span>
-                    </div>
-                    <span className="font-bold text-slate-600 shrink-0 ml-2">
-                      350 000 FCFA
-                    </span>
-                  </div>
-                ))}
-              </div>
-              <div className="pt-1">
                 <Link
-                  href="/parcours-ohta"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#5b21b6] hover:underline"
+                  href="/master-classes"
+                  className="font-bold text-[#5b21b6] hover:underline"
                 >
-                  Consulter les règles détaillées du parcours ICertOHTA
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  Voir le programme →
+                </Link>
+              </div>
+            </div>
+
+            {/* Master Class 2 */}
+            <div className="rounded-2xl border-2 border-cyan-200 bg-cyan-50/40 p-6 sm:p-7 space-y-4 flex flex-col justify-between">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="px-3 py-1 rounded-lg text-xs font-bold bg-cyan-700 text-white">
+                    MASTER CLASS 2
+                  </span>
+                  <span className="text-xs font-semibold text-cyan-900">
+                    Présentiel • Stratégie &amp; Pilotage (Modèle AIHA)
+                  </span>
+                </div>
+                <h3 className="text-xl font-extrabold text-slate-900">
+                  Stratégie d&apos;élaboration, de mise en œuvre et de
+                  suivi-évaluation d&apos;un programme d&apos;hygiène
+                  industrielle en entreprise
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Concevez, déployez et pilotez un programme complet
+                  d&apos;hygiène industrielle conforme aux normes internationales
+                  et à la stratégie d&apos;évaluation des expositions de
+                  l&apos;AIHA.
+                </p>
+              </div>
+              <div className="pt-3 border-t border-cyan-200/70 flex items-center justify-between text-xs">
+                <span className="font-semibold text-slate-600">
+                  Forfaits entreprises de 10 ou 20 participants disponibles
+                </span>
+                <Link
+                  href="/master-classes"
+                  className="font-bold text-cyan-800 hover:underline"
+                >
+                  Voir le programme →
                 </Link>
               </div>
             </div>
