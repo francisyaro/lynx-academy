@@ -226,7 +226,7 @@ function createOhtaCourse(params: {
     title: params.title,
     subtitle: params.subtitle,
     description: params.description,
-    category_name: "Hygiène du travail (Filière iCertOHTA)",
+    category_name: "Hygiène Industrielle",
     level: params.level,
     language: "Français",
     modality: "Hybride",
@@ -271,7 +271,7 @@ export const INITIAL_COURSES: Course[] = [
     id: "10000000-0000-0000-0000-000000000201",
     code: "OHTA201",
     slug: "ohta201-principes-de-base-en-hygiene-du-travail",
-    title: "Principes fondamentaux de l'hygiène du travail",
+    title: "Principes de base de l'hygiène industrielle",
     subtitle:
       "Introduction aux concepts de base de l'hygiène industrielle et à l'approche méthodologique ARECC.",
     description:

@@ -438,81 +438,44 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5.1.6 SECTION INSTITUTIONNELLE EHS LYNX AFRIK & ACTUALITÉS */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
-        <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between space-y-5">
-          <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <img
-                src="/images/logo-ehslynxafrik-compact.png"
-                alt="EHS LYNX AFRIK"
-                className="h-14 w-auto object-contain"
-              />
-              <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">
-                  Organisme Fondateur
-                </span>
-                <h2 className="text-xl font-extrabold text-slate-900">
-                  À propos d&apos;EHS LYNX AFRIK
-                </h2>
-              </div>
-            </div>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              {settings.institution_presentation}
-            </p>
-          </div>
-          <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
-            <div className="flex items-center gap-2 text-xs text-emerald-800 font-semibold">
-              <ShieldCheck className="w-4 h-4" />
-              <span>Expertise terrain &amp; formation professionnelle</span>
-            </div>
-            <Link
-              href="/a-propos"
-              className="text-sm font-bold text-[#5b21b6] hover:underline"
-            >
-              En savoir plus →
-            </Link>
-          </div>
+      {/* 5.1.6 SECTION ACTUALITÉS */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+        <div className="flex items-center justify-between">
+          <h2 className="text-xl font-extrabold text-slate-900">
+            Actualités &amp; Annonces Professionnelles
+          </h2>
+          <Link
+            href="/actualites"
+            className="text-sm font-bold text-[#5b21b6] hover:underline"
+          >
+            Toutes les actualités →
+          </Link>
         </div>
-
-        <div className="lg:col-span-7 space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Actualités &amp; Annonces Professionnelles
-            </h2>
-            <Link
-              href="/actualites"
-              className="text-sm font-bold text-[#5b21b6] hover:underline"
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {news.map((post) => (
+            <article
+              key={post.id}
+              className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between space-y-4"
             >
-              Toutes les actualités →
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {news.map((post) => (
-              <article
-                key={post.id}
-                className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between space-y-4"
+              <div className="space-y-2">
+                <span className="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-violet-50 text-[#5b21b6]">
+                  {post.category}
+                </span>
+                <h3 className="font-bold text-slate-900 text-base leading-snug">
+                  {post.title}
+                </h3>
+                <p className="text-xs text-slate-600 leading-relaxed line-clamp-3">
+                  {post.excerpt}
+                </p>
+              </div>
+              <Link
+                href="/actualites"
+                className="text-xs font-bold text-[#5b21b6] hover:underline"
               >
-                <div className="space-y-2">
-                  <span className="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-violet-50 text-[#5b21b6]">
-                    {post.category}
-                  </span>
-                  <h3 className="font-bold text-slate-900 text-base leading-snug">
-                    {post.title}
-                  </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed line-clamp-3">
-                    {post.excerpt}
-                  </p>
-                </div>
-                <Link
-                  href="/actualites"
-                  className="text-xs font-bold text-[#5b21b6] hover:underline"
-                >
-                  Lire l&apos;article complet →
-                </Link>
-              </article>
-            ))}
-          </div>
+                Lire l&apos;article complet →
+              </Link>
+            </article>
+          ))}
         </div>
       </section>
     </div>

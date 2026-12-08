@@ -56,9 +56,6 @@ export function CourseCard({ course, nextSession }: CourseCardProps) {
         </div>
 
         <div className="relative z-10">
-          <p className="text-xs font-medium text-cyan-300 mb-1">
-            {course.category_name}
-          </p>
           <h3 className="text-lg font-bold text-white leading-snug line-clamp-2 group-hover:text-cyan-200 transition-colors">
             {course.title}
           </h3>
