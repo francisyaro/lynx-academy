@@ -71,12 +71,12 @@ INSERT INTO instructors (
   ),
   (
     '00000000-0000-0000-0000-000000000104',
-    'Dr. Gilbert BAMA, Occ,Phys, Msc Toxicology',
-    'Instructeur Lynx Academy',
-    'Docteur en Médecine (Occ. Phys.), Master en Toxicologie',
-    'Instructeur Lynx Academy spécialisé en toxicologie professionnelle, surveillance biologique et évaluation des expositions.',
-    'Biographie détaillée configurable par l''administrateur depuis le back-office.',
-    ARRAY['Hygiène industrielle', 'Toxicologie professionnelle', 'Surveillance biologique des expositions'],
+    'Dr Gilbert BAMA',
+    'Médecin du Travail et BioToxicologue Industriel | Instructeur Lynx Academy',
+    'DES en Médecine du Travail, DES en Santé publique, Master II en Biotoxicologie Appliquée à la Santé, à l''Industrie et à l''Environnement • Certificat NEBOSH international, Certificat en Médecine Intégrative et Santé Environnementale, Certificat en Dommages corporels et Assurances',
+    'Expert Senior National en Santé et Environnement (N°01030B2026/CAEN) • Inscrit au Tableau des Experts du TGI de Ouagadougou (N°015 EXP-2026/MJ/CAO/GC).',
+    'Expert Senior National en Santé et Environnement (Pollution industrielle et nuisances environnementales) sous le N°01030B2026/CAEN de l''Agence pour la Promotion de l''Expertise Nationale, inscrit au Tableau des Experts auprès du Tribunal de Grande Instance (TGI) de Ouagadougou sous le N°015 EXP-2026/MJ/CAO/GC.',
+    ARRAY['Biotoxicologie industrielle & environnementale', 'Pollution industrielle et nuisances environnementales', 'Médecine du travail & Santé environnementale'],
     NULL
   )
 ON CONFLICT (id) DO UPDATE SET
