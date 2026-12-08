@@ -61,7 +61,7 @@ export function Navbar({ user }: NavbarProps) {
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-cyan-400" />
             <span className="font-medium">
-              Une plateforme officielle d&apos;<strong>EHS LYNX AFRIK</strong> — Hygiène Industrielle, SST &amp; Environnement
+              Une plateforme officielle d&apos;<strong>EHS LYNX AFRIK</strong> — Hygiène Industrielle &amp; Hygiène Environnementale
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-violet-200">

@@ -37,10 +37,10 @@ export default async function FormationsPage({
         </h1>
         <p className="text-violet-100 max-w-3xl text-sm sm:text-base">
           Consultez les huit (8) modules officiels du programme iCertOHTA en
-          hygiène du travail (<strong>250 000 FCFA</strong> pour OHTA201 et{" "}
+          hygiène industrielle (<strong>250 000 FCFA</strong> pour OHTA201 et{" "}
           <strong>350 000 FCFA</strong> pour les modules intermédiaires OHTA501 à
-          OHTA507) ainsi que nos formations et Master Classes en santé-sécurité
-          au travail.
+          OHTA507) ainsi que nos formations et Master Classes en hygiène
+          industrielle et hygiène environnementale.
         </p>
       </div>
 

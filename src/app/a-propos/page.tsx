@@ -51,8 +51,8 @@ export default function AProposPage() {
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
             Faciliter l&apos;accès à la formation professionnelle de haut niveau
-            en hygiène industrielle, métrologie des expositions et santé-sécurité
-            au travail au Burkina Faso et en Afrique francophone.
+            en hygiène industrielle, métrologie des expositions et hygiène
+            environnementale au Burkina Faso et en Afrique francophone.
           </p>
         </div>
 

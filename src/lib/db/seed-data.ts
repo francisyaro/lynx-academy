@@ -21,11 +21,11 @@ export const INITIAL_SITE_SETTINGS: SiteSettings = {
   hero_title:
     "La plate-forme d'excellence de formation et d'information en hygiène industrielle et environnementale",
   hero_subtitle:
-    "Développez vos compétences, prévenez les risques et protégez la santé au travail avec LYNX ACADEMY, une initiative d'EHS LYNX AFRIK.",
+    "Développez vos compétences, prévenez les risques et maîtrisez les expositions industrielles et environnementales avec LYNX ACADEMY, une initiative d'EHS LYNX AFRIK.",
   hero_primary_cta: "Programme iCertOHTA",
   hero_secondary_cta: "Master Classes & Webinaires",
   institution_presentation:
-    "EHS LYNX AFRIK est un cabinet et organisme de référence spécialisé en hygiène industrielle, santé et sécurité au travail (SST) et environnement au Burkina Faso et en Afrique francophone. À travers LYNX ACADEMY, nous accompagnons les entreprises minières, industrielles, énergétiques et de services ainsi que les préventeurs dans le renforcement opérationnel des compétences et l'évaluation maîtrise des expositions professionnelles.",
+    "EHS LYNX AFRIK est un cabinet et organisme de référence spécialisé en hygiène industrielle et hygiène environnementale au Burkina Faso et en Afrique francophone. À travers LYNX ACADEMY, nous accompagnons les entreprises minières, industrielles, énergétiques et de services ainsi que les spécialistes dans le renforcement opérationnel des compétences et la maîtrise des expositions professionnelles et environnementales.",
   contact_address: "02 BP 5922 Ouagadougou 02, Burkina Faso",
   contact_email: "info@ehslynx.com",
   contact_phone_bf: "+226 05 18 18 81",
@@ -129,7 +129,7 @@ export const INITIAL_INSTRUCTORS: Instructor[] = [
       "Instructeur Lynx Academy spécialisé en toxicologie professionnelle et évaluation des risques chimiques.",
     full_bio:
       "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
-    expertise_areas: ["Toxicologie", "Risques chimiques", "Santé au travail"],
+    expertise_areas: ["Toxicologie", "Risques chimiques", "Hygiène industrielle"],
     linkedin_url: "https://www.linkedin.com",
     email: "info@ehslynx.com",
     is_active: true,
@@ -144,7 +144,7 @@ export const INITIAL_INSTRUCTORS: Instructor[] = [
       "Instructeur Lynx Academy spécialisé en toxicologie et hygiène des substances dangereuses.",
     full_bio:
       "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
-    expertise_areas: ["Toxicologie", "Substances dangereuses", "Prévention SST"],
+    expertise_areas: ["Toxicologie", "Substances dangereuses", "Hygiène environnementale"],
     linkedin_url: "https://www.linkedin.com",
     email: "info@ehslynx.com",
     is_active: true,
@@ -154,15 +154,15 @@ export const INITIAL_INSTRUCTORS: Instructor[] = [
     id: "00000000-0000-0000-0000-000000000104",
     full_name: "Dr. Gilbert BAMA, Occ,Phys, Msc Toxicology",
     title: "Instructeur Lynx Academy",
-    qualifications: "Médecin du travail (Occ. Phys.), Master en Toxicologie",
+    qualifications: "Docteur en Médecine (Occ. Phys.), Master en Toxicologie",
     short_bio:
-      "Instructeur Lynx Academy spécialisé en médecine du travail, surveillance biologique et toxicologie.",
+      "Instructeur Lynx Academy spécialisé en toxicologie professionnelle, surveillance biologique et évaluation des expositions.",
     full_bio:
       "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
     expertise_areas: [
-      "Médecine du travail",
+      "Hygiène industrielle",
       "Toxicologie professionnelle",
-      "Surveillance médicale des expositions",
+      "Surveillance biologique des expositions",
     ],
     linkedin_url: "https://www.linkedin.com",
     email: "info@ehslynx.com",
@@ -200,11 +200,11 @@ const DEFAULT_FAQ = [
 ];
 
 const DEFAULT_AUDIENCE = [
-  "Professionnels de la santé et sécurité au travail (SST)",
-  "Responsables et animateurs QHSE / HSE",
-  "Hygiénistes du travail et techniciens en métrologie",
+  "Spécialistes en hygiène industrielle et hygiène environnementale",
+  "Responsables et animateurs QHSE",
+  "Hygiénistes industriels et techniciens en métrologie",
   "Ingénieurs d'exploitation minière, industrielle et énergétique",
-  "Médecins du travail et infirmiers en santé au travail",
+  "Consultants et auditeurs en environnement industriel",
 ];
 
 function createOhtaCourse(params: {
@@ -277,14 +277,14 @@ export const INITIAL_COURSES: Course[] = [
     subtitle:
       "Introduction aux concepts de base de l'hygiène industrielle et à l'approche méthodologique ARECC.",
     description:
-      "Ce module propose une introduction complète aux concepts de base de l'hygiène industrielle : démarche ARECC (Anticipation, Reconnaissance, Évaluation, Contrôle et Communication), classes d'agents de risques, toxicologie industrielle essentielle et place de l'hygiéniste industriel dans l'approche pluridisciplinaire SST.",
+      "Ce module propose une introduction complète aux concepts de base de l'hygiène industrielle : démarche ARECC (Anticipation, Reconnaissance, Évaluation, Contrôle et Communication), classes d'agents de risques, toxicologie industrielle essentielle et place de l'hygiéniste industriel dans l'approche pluridisciplinaire.",
     level: "Fondamental",
     ohta_track_type: "foundation",
     price_xof: 250000,
     objectives: [
       "Définir l'hygiène industrielle et son approche méthodologique (ARECC)",
       "Connaître le domaine d'application de l'hygiène industrielle : les classes des agents de risques (chimiques, physiques, biologiques) et les facteurs de risques ergonomiques et psychosociaux",
-      "Connaître le rôle et l'importance de l'hygiène industrielle dans l'approche pluridisciplinaire de gestion des services de santé et sécurité au travail",
+      "Connaître le rôle et l'importance de l'hygiène industrielle dans l'approche pluridisciplinaire en entreprise",
       "Connaître les concepts essentiels de toxicologie industrielle",
       "Comprendre la profession d'hygiéniste industriel : éthique, rôle et responsabilités, opportunités et avantages",
     ],
@@ -312,7 +312,7 @@ export const INITIAL_COURSES: Course[] = [
       "Présenter et interpréter les résultats d'exposition pour l'évaluation des risques sanitaires et la conformité réglementaire",
     ],
     prerequisites: [
-      "Connaissances de base en hygiène du travail (type OHTA201) ou expérience pratique en SST / chimie industrielle.",
+      "Connaissances de base en hygiène industrielle (type OHTA201) ou expérience pratique en chimie / métrologie industrielle.",
     ],
     certification_info:
       "Module intermédiaire OBLIGATOIRE (1/4) dans le cadre du parcours d'éligibilité au certificat international iCertOHTA, sous réserve de réussite à l'examen officiel selon les règles OHTA.",
@@ -412,7 +412,7 @@ export const INITIAL_COURSES: Course[] = [
       "Proposer des mesures de maîtrise adaptées à l'ambiance thermique",
     ],
     prerequisites: [
-      "Connaissances fondamentales en hygiène du travail ou prévention SST.",
+      "Connaissances fondamentales en hygiène industrielle ou prévention des expositions.",
     ],
     certification_info:
       "Module intermédiaire AU CHOIX admissible pour le parcours iCertOHTA (2 modules au choix requis en complément des 4 obligatoires).",
@@ -425,7 +425,7 @@ export const INITIAL_COURSES: Course[] = [
     subtitle:
       "Amiante et fibres minérales artificielles : repérage, confinement, prélèvement d'air, microscopie et contrôles de restitution.",
     description:
-      "Ce module optionnel couvre l'amiante et les autres fibres, dont les fibres minérales artificielles, les mécanismes d'exposition professionnelle à ces fibres, leurs risques pour la santé, ainsi que les moyens d'évaluation et de maîtrise. Il s'adresse aussi bien aux consultants amiante qu'aux professionnels de la santé au travail.",
+      "Ce module optionnel couvre l'amiante et les autres fibres, dont les fibres minérales artificielles, les mécanismes d'exposition professionnelle à ces fibres, leurs risques pour la santé, ainsi que les moyens d'évaluation et de maîtrise. Il s'adresse aussi bien aux consultants amiante qu'aux spécialistes en hygiène industrielle et environnementale.",
     level: "Intermédiaire",
     ohta_track_type: "intermediate_optional",
     price_xof: 350000,
@@ -462,7 +462,7 @@ export const INITIAL_COURSES: Course[] = [
       "Prendre en compte les aspects environnementaux d'une bonne conception ergonomique",
     ],
     prerequisites: [
-      "Aucun prérequis technique strict ; expérience en prévention SST souhaitée.",
+      "Aucun prérequis technique strict ; expérience en hygiène industrielle ou environnementale souhaitée.",
     ],
     certification_info:
       "Module intermédiaire AU CHOIX admissible pour le parcours iCertOHTA (2 modules au choix requis en complément des 4 obligatoires).",
@@ -665,7 +665,7 @@ export const INITIAL_WEBINARS: Webinar[] = [
       "Évaluation des environnements de travail : Nouvelles technologies de mesure des expositions professionnelles",
     description:
       "Communication présentée à l'occasion de la 1ère Rencontre Internationale en Santé et Sécurité au Travail / 12e Congrès National de Médecine du Travail (STMT / OIT).",
-    topic: "Rencontre Internationale SST & Congrès Médecine du Travail",
+    topic: "Congrès International — Métrologie des Expositions",
     speaker_name: "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA",
     speaker_title:
       "Consultant et formateur principal EHS LYNX | Spécialiste en analyse de données d'expositions professionnelles (AIHA EDA)",
@@ -689,7 +689,7 @@ export const INITIAL_WEBINARS: Webinar[] = [
       "Atelier spécialisé : Évaluation de la contrainte thermique (WBGT) et plan de prévention fortes chaleurs",
     description:
       "Session interactive approfondie sur le mesurage des ambiances thermiques chaudes, l'acclimatation des travailleurs et l'organisation sécurisée des chantiers exposés.",
-    topic: "Ambiances Physiques & SST",
+    topic: "Ambiances Physiques & Hygiène Industrielle",
     speaker_name: "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA",
     speaker_title: "Manager Général & Formateur Principal EHS LYNX AFRIK",
     cover_image_url: "/images/dionibe-some.png",
@@ -793,7 +793,7 @@ export const INITIAL_NEWS_POSTS: NewsPost[] = [
     id: "40000000-0000-0000-0000-000000000001",
     slug: "lancement-officiel-plateforme-numerique-lynx-academy",
     title:
-      "LYNX ACADEMY : EHS LYNX AFRIK déploie sa plateforme numérique dédiée à l'hygiène industrielle et à la SST",
+      "LYNX ACADEMY : EHS LYNX AFRIK déploie sa plateforme numérique dédiée à l'hygiène industrielle et à l'hygiène environnementale",
     excerpt:
       "Découvrez notre nouvel environnement numérique conçu pour faciliter l'accès aux 8 modules du catalogue OHTA, aux webinaires techniques et à notre bibliothèque de ressources en Afrique francophone.",
     content:

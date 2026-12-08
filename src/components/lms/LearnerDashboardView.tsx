@@ -181,7 +181,7 @@ export function LearnerDashboardView({
           </h1>
           <p className="text-xs sm:text-sm text-violet-100">
             {user.job_title || "Apprenant"} •{" "}
-            {user.organization || "Professionnel SST"} ({user.country})
+            {user.organization || "Professionnel Hygiène Industrielle"} ({user.country})
           </p>
         </div>
 

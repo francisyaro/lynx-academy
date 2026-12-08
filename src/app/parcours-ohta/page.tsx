@@ -97,15 +97,15 @@ export default function ParcoursOhtaPage() {
               2. À qui s&apos;adresse le programme iCertOHTA ?
             </h3>
             <ul className="space-y-1 text-xs sm:text-sm text-slate-700">
-              <li>• Responsables et techniciens QHSE / SST</li>
-              <li>• Médecins et infirmiers en santé au travail</li>
-              <li>• Consultants en santé, sécurité et environnement</li>
+              <li>• Spécialistes en hygiène industrielle et environnementale</li>
+              <li>• Responsables et techniciens QHSE</li>
+              <li>• Consultants en hygiène industrielle et environnement</li>
               <li>• Cadres et responsables d&apos;entreprises industrielles</li>
-              <li>• Inspecteurs et contrôleurs du travail</li>
+              <li>• Inspecteurs et contrôleurs techniques</li>
               <li>• Superviseurs et responsables d&apos;équipes</li>
               <li>
                 • Étudiants et jeunes diplômés souhaitant se spécialiser en
-                hygiène du travail
+                hygiène industrielle
               </li>
             </ul>
           </div>

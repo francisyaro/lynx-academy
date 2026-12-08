@@ -417,7 +417,7 @@ export function adminCreateOrUpdateCourse(
     title: input.title.trim(),
     subtitle: input.subtitle.trim(),
     description: input.description.trim(),
-    category_name: input.category_name.trim() || "Hygiène Industrielle & SST",
+    category_name: input.category_name.trim() || "Hygiène Industrielle & Hygiène Environnementale",
     level: input.level,
     language: input.language || "Français",
     modality: input.modality,
@@ -432,7 +432,7 @@ export function adminCreateOrUpdateCourse(
     cover_image_url: "/images/favicon-lynxacademy-grand.fw.png",
     target_audience: input.target_audience?.length
       ? input.target_audience
-      : ["Professionnels SST, QHSE, Ingénieurs et Techniciens"],
+      : ["Professionnels en Hygiène Industrielle, Environnementale, QHSE, Ingénieurs et Techniciens"],
     prerequisites: input.prerequisites?.length
       ? input.prerequisites
       : ["Aucun prérequis formel n'est défini."],

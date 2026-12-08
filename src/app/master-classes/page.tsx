@@ -12,7 +12,7 @@ import {
 export const metadata = {
   title: "LYNX ACADEMY Master Classes — Hygiène Industrielle",
   description:
-    "Master Classes en hygiène industrielle destinées aux médecins du travail, ingénieurs QHSE et ingénieurs SST pour déployer l'approche pluridisciplinaire en entreprise.",
+    "Master Classes en hygiène industrielle et hygiène environnementale destinées aux ingénieurs QHSE, cadres industriels et professionnels des spécialités connexes.",
 };
 
 export default function MasterClassesPage() {
@@ -25,13 +25,13 @@ export default function MasterClassesPage() {
           LYNX ACADEMY MASTER CLASSES
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight">
-          Master Classes en Hygiène Industrielle pour les Professionnels SST &amp; QHSE
+          Master Classes en Hygiène Industrielle &amp; Hygiène Environnementale
         </h1>
         <p className="text-violet-100 max-w-3xl text-sm sm:text-base leading-relaxed">
           La série de Master Classes de LYNX ACADEMY est conçue pour répondre aux
-          besoins spécifiques des professionnels des autres spécialités de la
-          santé et sécurité au travail (médecins du travail, ingénieurs QHSE,
-          ingénieurs SST, etc.). Elle vise à renforcer leurs connaissances et
+          besoins spécifiques des professionnels des spécialités connexes
+          (ingénieurs QHSE, responsables environnement, cadres techniques et
+          opérationnels, etc.). Elle vise à renforcer leurs connaissances et
           leurs compétences en matière de bonnes pratiques d&apos;hygiène
           industrielle, afin de favoriser le déploiement effectif de
           l&apos;approche pluridisciplinaire au sein des entreprises et des

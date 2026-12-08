@@ -18,7 +18,7 @@ export default async function WebinairesPage() {
           Conférences Techniques &amp; Échanges Experts
         </div>
         <h1 className="text-3xl sm:text-4xl font-extrabold">
-          Webinaires en Hygiène Industrielle, SST &amp; Environnement
+          Webinaires en Hygiène Industrielle &amp; Hygiène Environnementale
         </h1>
         <p className="text-violet-100 max-w-3xl text-sm sm:text-base">
           Un espace dédié à la diffusion et à la vulgarisation des connaissances

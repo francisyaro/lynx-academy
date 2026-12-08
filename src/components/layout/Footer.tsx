@@ -33,8 +33,8 @@ export function Footer({ settings }: FooterProps) {
             </div>
             <p className="text-sm text-violet-200/90 leading-relaxed">
               Plateforme numérique de formation professionnelle et
-              d&apos;information en hygiène industrielle, hygiène du travail,
-              santé et sécurité au travail (SST) et environnement.
+              d&apos;information en hygiène industrielle et hygiène
+              environnementale.
             </p>
             <div className="pt-2 flex items-center gap-3">
               <div className="bg-white px-2.5 py-1.5 rounded-lg inline-flex items-center">
@@ -85,7 +85,7 @@ export function Footer({ settings }: FooterProps) {
                   href="/bibliotheque"
                   className="hover:text-cyan-300 transition"
                 >
-                  Bibliothèque numérique SST
+                  Bibliothèque numérique spécialisée
                 </Link>
               </li>
               <li>

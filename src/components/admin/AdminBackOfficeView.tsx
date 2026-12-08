@@ -1134,7 +1134,7 @@ export function AdminBackOfficeView({
                     action: "create_webinar",
                     title: webTitle,
                     description: webDesc,
-                    topic: "Hygiène Industrielle & SST",
+                    topic: "Hygiène Industrielle & Environnementale",
                     speaker_name: webSpeaker,
                     speaker_title: "Expert EHS LYNX AFRIK",
                     is_free: webIsFree,

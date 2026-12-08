@@ -8,11 +8,11 @@ import { getDb } from "@/lib/db/store";
 export const metadata: Metadata = {
   title: {
     default:
-      "LYNX ACADEMY — Formations en Hygiène Industrielle, SST & Environnement | EHS LYNX AFRIK",
+      "LYNX ACADEMY — Formations en Hygiène Industrielle & Hygiène Environnementale | EHS LYNX AFRIK",
     template: "%s | LYNX ACADEMY — EHS LYNX AFRIK",
   },
   description:
-    "Plateforme numérique professionnelle de formation et d'information en hygiène industrielle, hygiène du travail (modules OHTA), santé et sécurité au travail et environnement au Burkina Faso et en Afrique francophone.",
+    "Plateforme numérique professionnelle de formation et d'information en hygiène industrielle (modules iCertOHTA) et en hygiène environnementale au Burkina Faso et en Afrique francophone.",
   icons: {
     icon: "/images/favicon-lynxacademy-grand.fw.png",
   },

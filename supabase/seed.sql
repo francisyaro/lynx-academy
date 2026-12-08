@@ -16,11 +16,11 @@ INSERT INTO site_settings (
   social_links
 ) VALUES (
   'global',
-  'Développez vos compétences. Prévenez les risques. Protégez la santé au travail.',
-  'Formez-vous aux meilleures pratiques en hygiène industrielle, santé et sécurité au travail et environnement, avec LYNX ACADEMY, une initiative d''EHS LYNX AFRIK.',
-  'Découvrir les formations',
-  'Voir les prochains webinaires',
-  'EHS LYNX AFRIK accompagne les entreprises, les industries et les professionnels du Burkina Faso et d''Afrique francophone dans l''évaluation, la maîtrise et la prévention des risques professionnels et environnementaux.',
+  'La plate-forme d''excellence de formation et d''information en hygiène industrielle et environnementale',
+  'Développez vos compétences, prévenez les risques et maîtrisez les expositions industrielles et environnementales avec LYNX ACADEMY, une initiative d''EHS LYNX AFRIK.',
+  'Programme iCertOHTA',
+  'Master Classes & Webinaires',
+  'EHS LYNX AFRIK accompagne les entreprises, les industries et les spécialistes du Burkina Faso et d''Afrique francophone dans l''évaluation et la maîtrise des expositions industrielles et environnementales.',
   '02 BP 5922 Ouagadougou 02, Burkina Faso',
   'info@ehslynx.com',
   '+226 05 18 18 81',
@@ -56,7 +56,7 @@ INSERT INTO instructors (
     'PhDc, Docteur en Pharmacie (PharmD), Master en Toxicologie',
     'Instructeur Lynx Academy spécialisé en toxicologie professionnelle et évaluation des risques chimiques.',
     'Biographie détaillée configurable par l''administrateur depuis le back-office.',
-    ARRAY['Toxicologie', 'Risques chimiques', 'Santé au travail'],
+    ARRAY['Toxicologie', 'Risques chimiques', 'Hygiène industrielle'],
     NULL
   ),
   (
@@ -66,17 +66,17 @@ INSERT INTO instructors (
     'Docteur en Pharmacie (PharmD), Master en Toxicologie',
     'Instructeur Lynx Academy spécialisé en toxicologie et hygiène des substances dangereuses.',
     'Biographie détaillée configurable par l''administrateur depuis le back-office.',
-    ARRAY['Toxicologie', 'Substances dangereuses', 'Prévention SST'],
+    ARRAY['Toxicologie', 'Substances dangereuses', 'Hygiène environnementale'],
     NULL
   ),
   (
     '00000000-0000-0000-0000-000000000104',
     'Dr. Gilbert BAMA, Occ,Phys, Msc Toxicology',
     'Instructeur Lynx Academy',
-    'Médecin du travail (Occ. Phys.), Master en Toxicologie',
-    'Instructeur Lynx Academy spécialisé en médecine du travail, surveillance biologique et toxicologie.',
+    'Docteur en Médecine (Occ. Phys.), Master en Toxicologie',
+    'Instructeur Lynx Academy spécialisé en toxicologie professionnelle, surveillance biologique et évaluation des expositions.',
     'Biographie détaillée configurable par l''administrateur depuis le back-office.',
-    ARRAY['Médecine du travail', 'Toxicologie professionnelle', 'Surveillance médicale'],
+    ARRAY['Hygiène industrielle', 'Toxicologie professionnelle', 'Surveillance biologique des expositions'],
     NULL
   )
 ON CONFLICT (id) DO UPDATE SET
