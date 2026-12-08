@@ -122,9 +122,11 @@ export default function AProposPage() {
                   {inst.title}
                 </p>
                 <p className="text-xs text-slate-600">{inst.qualifications}</p>
-                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed pt-1">
-                  {inst.full_bio}
-                </p>
+                {inst.full_bio && (
+                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed pt-1">
+                    {inst.full_bio}
+                  </p>
+                )}
                 <div className="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-3 text-xs">
                   {inst.email && (
                     <span className="text-slate-600 font-medium">

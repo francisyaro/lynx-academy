@@ -106,8 +106,7 @@ export const INITIAL_INSTRUCTORS: Instructor[] = [
       "Certifié en Hygiène Industrielle (CIH), en Sécurité au travail (CSP) et en Santé Publique environnementale (CPH) • Spécialiste inscrit au registre Exposure Decision Analysis (EDA) de l'AIHA • Ambassadeur plénipotentiaire d'AIHA pour le Burkina Faso et l'Afrique francophone",
     short_bio:
       "Instructeur principal du Programme iCertOHTA (Zone Afrique Francophone), Manager Général / Consultant et Formateur Principal à EHS LYNX AFRIK, Ambassadeur plénipotentiaire d'AIHA.",
-    full_bio:
-      "Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA est certifié en Hygiène Industrielle, en Sécurité au travail et en Santé Publique environnementale. Spécialiste inscrit au registre de l'American Industrial Hygiene Association (AIHA) dédié à l'analyse des données d'exposition professionnelle (Exposure Decision Analysis Registry) et Ambassadeur plénipotentiaire d'AIHA pour le Burkina Faso et l'Afrique francophone, il exerce comme Instructeur principal du Programme iCertOHTA et Manager Général / Formateur Principal d'EHS LYNX AFRIK.",
+    full_bio: "",
     expertise_areas: [
       "Hygiène Industrielle (CIH) & Programme iCertOHTA",
       "Analyse des données d'exposition professionnelle (AIHA EDA)",

@@ -45,7 +45,7 @@ INSERT INTO instructors (
     'Instructeur principal du Programme iCertOHTA – Zone Afrique Francophone | Manager Général, Consultant & Formateur Principal EHS LYNX AFRIK',
     'Certifié en Hygiène Industrielle (CIH), en Sécurité au travail (CSP) et en Santé Publique environnementale (CPH) • Spécialiste inscrit au registre Exposure Decision Analysis (EDA) de l''AIHA • Ambassadeur plénipotentiaire d''AIHA pour le Burkina Faso et l''Afrique francophone',
     'Instructeur principal du Programme iCertOHTA (Zone Afrique Francophone), Manager Général / Consultant et Formateur Principal à EHS LYNX AFRIK, Ambassadeur plénipotentiaire d''AIHA.',
-    'Dionibé SOMÉ, PhDc, CIH, CSP, CPH, EDA est certifié en Hygiène Industrielle, en Sécurité au travail et en Santé Publique environnementale. Spécialiste inscrit au registre Exposure Decision Analysis de l''AIHA et Ambassadeur plénipotentiaire d''AIHA pour le Burkina Faso et l''Afrique francophone.',
+    '',
     ARRAY['Hygiène Industrielle (CIH) & Programme iCertOHTA', 'Analyse des données d''exposition professionnelle (AIHA EDA)', 'Santé et Sécurité au Travail (CSP)', 'Santé Publique Environnementale (CPH)'],
     '/images/dionibe-some.png'
   ),

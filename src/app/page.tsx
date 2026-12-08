@@ -115,7 +115,7 @@ export default function HomePage() {
                   >
                     <GraduationCap className="w-7 h-7 text-cyan-400 mb-2" />
                     <div className="font-bold text-sm text-white group-hover:text-cyan-300">
-                      Modules iCertOHTA
+                      iCertOHTA
                     </div>
                     <p className="text-xs text-violet-200 mt-1">
                       6 modules requis + 1 recommandé (250k – 350k FCFA)
@@ -123,15 +123,15 @@ export default function HomePage() {
                   </Link>
 
                   <Link
-                    href="/master-classes"
+                    href="/webinaires"
                     className="p-4 rounded-2xl bg-violet-950/60 border border-violet-700/50 hover:border-cyan-400 transition group"
                   >
-                    <Award className="w-7 h-7 text-cyan-400 mb-2" />
+                    <Video className="w-7 h-7 text-cyan-400 mb-2" />
                     <div className="font-bold text-sm text-white group-hover:text-cyan-300">
-                      Master Classes
+                      Webinaires
                     </div>
                     <p className="text-xs text-violet-200 mt-1">
-                      Cohortes présentiel inter / intra-entreprise
+                      Sessions en direct &amp; échanges experts
                     </p>
                   </Link>
 
@@ -149,15 +149,15 @@ export default function HomePage() {
                   </Link>
 
                   <Link
-                    href="/parcours-ohta"
+                    href="/master-classes"
                     className="p-4 rounded-2xl bg-violet-950/60 border border-violet-700/50 hover:border-cyan-400 transition group"
                   >
                     <Award className="w-7 h-7 text-cyan-400 mb-2" />
                     <div className="font-bold text-sm text-white group-hover:text-cyan-300">
-                      Parcours ICertOHTA
+                      Master Classes
                     </div>
                     <p className="text-xs text-violet-200 mt-1">
-                      Suivi d&apos;éligibilité internationale
+                      Cohortes présentiel inter / intra-entreprise
                     </p>
                   </Link>
                 </div>
