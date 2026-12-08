@@ -20,8 +20,7 @@ export const INITIAL_SITE_SETTINGS: SiteSettings = {
   motto: "Labor - Disciplina - Honestas",
   hero_title:
     "La plate-forme d'excellence de formation et d'information en hygiène industrielle et environnementale",
-  hero_subtitle:
-    "Développez vos compétences, prévenez les risques et maîtrisez les expositions industrielles et environnementales avec LYNX ACADEMY, une initiative d'EHS LYNX AFRIK.",
+  hero_subtitle: "",
   hero_primary_cta: "Programme iCertOHTA",
   hero_secondary_cta: "Master Classes & Webinaires",
   institution_presentation:

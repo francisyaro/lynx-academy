@@ -45,9 +45,11 @@ export default function HomePage() {
                 {settings.hero_title}
               </h1>
 
-              <p className="text-base sm:text-lg text-violet-100/95 leading-relaxed max-w-2xl">
-                {settings.hero_subtitle}
-              </p>
+              {settings.hero_subtitle && (
+                <p className="text-base sm:text-lg text-violet-100/95 leading-relaxed max-w-2xl">
+                  {settings.hero_subtitle}
+                </p>
+              )}
 
               <div className="pt-2 flex flex-wrap items-center gap-4">
                 <Link

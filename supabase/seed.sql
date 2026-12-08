@@ -17,7 +17,7 @@ INSERT INTO site_settings (
 ) VALUES (
   'global',
   'La plate-forme d''excellence de formation et d''information en hygiène industrielle et environnementale',
-  'Développez vos compétences, prévenez les risques et maîtrisez les expositions industrielles et environnementales avec LYNX ACADEMY, une initiative d''EHS LYNX AFRIK.',
+  '',
   'Programme iCertOHTA',
   'Master Classes & Webinaires',
   'EHS LYNX AFRIK accompagne les entreprises, les industries et les spécialistes du Burkina Faso et d''Afrique francophone dans l''évaluation et la maîtrise des expositions industrielles et environnementales.',
