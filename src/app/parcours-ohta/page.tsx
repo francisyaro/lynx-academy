@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
 import {
-  AlertTriangle,
   ArrowRight,
   Award,
   CheckCircle2,
@@ -138,62 +137,48 @@ export default function ParcoursOhtaPage() {
         </div>
       </section>
 
-      {/* Les 4 distinctions essentielles (Section 8) */}
-      <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
-        <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
-          Les 4 niveaux de distinction réglementaire et pédagogique
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-          {[
-            {
-              step: "1. Suivi de la formation",
-              desc: "Participation aux sessions pédagogiques et progression sur le lecteur LMS de LYNX ACADEMY.",
-            },
-            {
-              step: "2. Réussite à un module OHTA",
-              desc: "Validation de l'examen officiel correspondant au module selon les procédures et barèmes définis par OHTA.",
-            },
-            {
-              step: "3. Certificat officiel de module",
-              desc: "Délivré selon la procédure officielle OHTA après confirmation des résultats. Jamais généré automatiquement par la plateforme.",
-            },
-            {
-              step: "4. Éligibilité ICertOHTA",
-              desc: "Requiert 6 modules intermédiaires officiellement validés (les 4 obligatoires + 2 optionnels admissibles) et le respect des exigences OHTA.",
-            },
-          ].map((item, idx) => (
-            <div
-              key={idx}
-              className="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2"
-            >
-              <div className="text-sm font-extrabold text-[#5b21b6]">
-                {item.step}
-              </div>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                {item.desc}
-              </p>
-            </div>
-          ))}
-        </div>
-
-        <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 flex items-start gap-3 text-xs sm:text-sm text-amber-950">
-          <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-          <div>
-            <strong>Avertissement important :</strong> Le module{" "}
-            <strong>OHTA201 (Principes de base en hygiène du travail)</strong>{" "}
-            constitue une formation fondamentale d&apos;introduction, mais{" "}
-            <strong>
-              ne doit pas être compté parmi les six (6) modules intermédiaires
-              exigés
-            </strong>{" "}
-            pour l&apos;éligibilité au diplôme international ICertOHTA.
-          </div>
-        </div>
-      </section>
-
       {/* Détail des 3 groupes de modules */}
       <div className="space-y-10">
-        {/* Groupe A : 4 Modules Intermédiaires Obligatoires */}
+        {/* Groupe 1 : Module Introductif recommandé (OHTA201) */}
+        <section className="space-y-4">
+          <div>
+            <span className="text-xs font-extrabold uppercase text-emerald-700">
+              Base Pédagogique Initiale
+            </span>
+            <h2 className="text-2xl font-extrabold text-slate-900">
+              Module Introductif recommandé
+            </h2>
+          </div>
+
+          {foundation.map((c) => (
+            <div
+              key={c.id}
+              className="bg-white rounded-2xl border border-emerald-200 p-6 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6"
+            >
+              <div className="space-y-2 max-w-2xl">
+                <div className="flex items-center gap-3">
+                  <span className="px-3 py-1 rounded-lg text-xs font-extrabold bg-emerald-700 text-white">
+                    {c.code} — Recommandé
+                  </span>
+                  <span className="text-sm font-extrabold text-[#4c1d95]">
+                    {formatXOF(c.price_xof)}
+                  </span>
+                </div>
+                <h3 className="text-lg font-bold text-slate-900">{c.title}</h3>
+                <p className="text-xs text-slate-600">{c.description}</p>
+              </div>
+              <Link
+                href={`/formations/${c.slug}`}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-bold bg-[#5b21b6] text-white hover:bg-[#4c1d95] shrink-0"
+              >
+                Consulter le module OHTA201
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          ))}
+        </section>
+
+        {/* Groupe 2 : Modules Obligatoires */}
         <section className="space-y-4">
           <div className="flex items-center justify-between">
             <div>
@@ -201,7 +186,7 @@ export default function ParcoursOhtaPage() {
                 Étape Clé 1 / 2 pour ICertOHTA
               </span>
               <h2 className="text-2xl font-extrabold text-slate-900">
-                Les 4 Modules Intermédiaires Obligatoires
+                Modules Obligatoires
               </h2>
             </div>
             <span className="px-3 py-1 rounded-full text-xs font-bold bg-violet-100 text-[#5b21b6]">
@@ -244,7 +229,7 @@ export default function ParcoursOhtaPage() {
           </div>
         </section>
 
-        {/* Groupe B : 3 Modules Intermédiaires Optionnels */}
+        {/* Groupe 3 : Modules Optionnels */}
         <section className="space-y-4">
           <div className="flex items-center justify-between">
             <div>
@@ -252,7 +237,7 @@ export default function ParcoursOhtaPage() {
                 Étape Clé 2 / 2 pour ICertOHTA
               </span>
               <h2 className="text-2xl font-extrabold text-slate-900">
-                Les Modules Intermédiaires Optionnels Proposés
+                Modules Optionnels
               </h2>
             </div>
             <span className="px-3 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-900">
@@ -294,45 +279,6 @@ export default function ParcoursOhtaPage() {
               </div>
             ))}
           </div>
-        </section>
-
-        {/* Groupe C : Module Fondamental OHTA201 */}
-        <section className="space-y-4">
-          <div>
-            <span className="text-xs font-extrabold uppercase text-emerald-700">
-              Base Pédagogique Initiale
-            </span>
-            <h2 className="text-2xl font-extrabold text-slate-900">
-              Module Fondamental (Hors quota des 6 modules intermédiaires)
-            </h2>
-          </div>
-
-          {foundation.map((c) => (
-            <div
-              key={c.id}
-              className="bg-white rounded-2xl border border-emerald-200 p-6 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6"
-            >
-              <div className="space-y-2 max-w-2xl">
-                <div className="flex items-center gap-3">
-                  <span className="px-3 py-1 rounded-lg text-xs font-extrabold bg-emerald-700 text-white">
-                    {c.code} — Fondamental
-                  </span>
-                  <span className="text-sm font-extrabold text-[#4c1d95]">
-                    {formatXOF(c.price_xof)}
-                  </span>
-                </div>
-                <h3 className="text-lg font-bold text-slate-900">{c.title}</h3>
-                <p className="text-xs text-slate-600">{c.description}</p>
-              </div>
-              <Link
-                href={`/formations/${c.slug}`}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-bold bg-[#5b21b6] text-white hover:bg-[#4c1d95] shrink-0"
-              >
-                Consulter le module OHTA201
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-          ))}
         </section>
       </div>
 
