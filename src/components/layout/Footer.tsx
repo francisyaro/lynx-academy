@@ -36,18 +36,6 @@ export function Footer({ settings }: FooterProps) {
               d&apos;information en hygiène industrielle et hygiène
               environnementale.
             </p>
-            <div className="pt-2 flex items-center gap-3">
-              <div className="bg-white px-2.5 py-1.5 rounded-lg inline-flex items-center">
-                <img
-                  src="/images/logo-ehslynxafrik-compact.png"
-                  alt="Logo EHS LYNX AFRIK"
-                  className="h-9 w-auto object-contain"
-                />
-              </div>
-              <span className="text-xs text-violet-200">
-                Organisme propriétaire &amp; opérateur pédagogique
-              </span>
-            </div>
           </div>
 
           {/* Colonne 2 : Rubriques & Catalogue */}
