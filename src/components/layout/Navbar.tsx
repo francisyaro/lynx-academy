@@ -55,16 +55,10 @@ export function Navbar({ user }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-md">
-      {/* Bandeau institutionnel supérieur EHS LYNX AFRIK */}
+      {/* Bandeau supérieur coordonnées */}
       <div className="bg-[#2e1065] text-white text-xs py-1.5 px-4">
-        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <span className="inline-block w-2 h-2 rounded-full bg-cyan-400" />
-            <span className="font-medium">
-              Une plateforme officielle d&apos;<strong>EHS LYNX AFRIK</strong> — Hygiène Industrielle &amp; Hygiène Environnementale
-            </span>
-          </div>
-          <div className="hidden sm:flex items-center gap-4 text-violet-200">
+        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-end gap-2">
+          <div className="flex items-center gap-4 text-violet-200">
             <span>Ouagadougou, Burkina Faso</span>
             <span>•</span>
             <a href="tel:+22605181881" className="hover:text-cyan-300 transition">
