@@ -26,6 +26,7 @@ import type {
   CourseSession,
   Enrollment,
   Instructor,
+  InstructorApplication,
   LibraryResource,
   NewsPost,
   Payment,
@@ -49,6 +50,7 @@ interface AdminBackOfficeViewProps {
   courses: Course[];
   sessions: CourseSession[];
   instructors: Instructor[];
+  instructorApplications: InstructorApplication[];
   learners: Array<Omit<Profile, "password_hash">>;
   enrollments: Enrollment[];
   payments: Payment[];
@@ -75,6 +77,7 @@ export function AdminBackOfficeView({
   courses,
   sessions,
   instructors,
+  instructorApplications,
   learners,
   enrollments,
   payments,
@@ -1062,6 +1065,123 @@ export function AdminBackOfficeView({
               Enregistrer la fiche formateur
             </button>
           </form>
+
+          <div className="pt-8 border-t border-slate-200 space-y-4">
+            <h3 className="text-lg font-extrabold text-slate-900">
+              Candidatures pour rejoindre l&apos;équipe pédagogique (
+              {instructorApplications.length})
+            </h3>
+            {instructorApplications.length === 0 ? (
+              <p className="text-xs text-slate-500">
+                Aucune candidature reçue pour le moment via le formulaire
+                public (/rejoindre-equipe-pedagogique).
+              </p>
+            ) : (
+              <div className="space-y-3">
+                {instructorApplications.map((app) => (
+                  <div
+                    key={app.id}
+                    className="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2 text-xs"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div>
+                        <span className="font-mono font-bold text-[#5b21b6] mr-2">
+                          {app.reference}
+                        </span>
+                        <strong className="text-sm text-slate-900">
+                          {app.first_name} {app.last_name}
+                        </strong>
+                        <span className="text-slate-500 ml-2">
+                          ({app.email} • {app.phone} • {app.country})
+                        </span>
+                      </div>
+                      <span
+                        className={`px-2.5 py-0.5 rounded-md font-bold ${
+                          app.status === "approved"
+                            ? "bg-emerald-100 text-emerald-800"
+                            : app.status === "shortlisted"
+                              ? "bg-cyan-100 text-cyan-900"
+                              : app.status === "rejected"
+                                ? "bg-red-100 text-red-800"
+                                : "bg-amber-100 text-amber-900"
+                        }`}
+                      >
+                        {app.status === "approved"
+                          ? "Approuvé"
+                          : app.status === "shortlisted"
+                            ? "Présélectionné"
+                            : app.status === "rejected"
+                              ? "Non retenu"
+                              : "En attente"}
+                      </span>
+                    </div>
+                    <div className="text-slate-700">
+                      <strong>Diplôme :</strong> {app.highest_degree} •{" "}
+                      <strong>Expérience :</strong> {app.years_experience} ans
+                      {app.certifications ? ` • Certif : ${app.certifications}` : ""}
+                    </div>
+                    <div className="text-slate-600">
+                      <strong>Domaines :</strong>{" "}
+                      {app.expertise_domains.join(", ")}
+                    </div>
+                    <p className="text-slate-700 bg-white p-2.5 rounded-xl border border-slate-200">
+                      {app.motivation}
+                    </p>
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          postAdminAction(
+                            {
+                              action: "review_instructor_application",
+                              applicationId: app.id,
+                              status: "shortlisted",
+                            },
+                            `Candidature ${app.reference} présélectionnée.`
+                          )
+                        }
+                        className="px-3 py-1.5 rounded-lg font-bold bg-cyan-700 text-white"
+                      >
+                        Présélectionner
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          postAdminAction(
+                            {
+                              action: "review_instructor_application",
+                              applicationId: app.id,
+                              status: "approved",
+                            },
+                            `Candidature ${app.reference} approuvée.`
+                          )
+                        }
+                        className="px-3 py-1.5 rounded-lg font-bold bg-emerald-700 text-white"
+                      >
+                        Approuver
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          postAdminAction(
+                            {
+                              action: "review_instructor_application",
+                              applicationId: app.id,
+                              status: "rejected",
+                            },
+                            `Candidature ${app.reference} classée sans suite.`
+                          )
+                        }
+                        className="px-3 py-1.5 rounded-lg font-bold border border-red-200 text-red-700 bg-white"
+                      >
+                        Refuser
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       )}
 

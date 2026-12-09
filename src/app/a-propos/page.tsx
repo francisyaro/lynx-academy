@@ -1,7 +1,8 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight, ShieldCheck, UserPlus } from "lucide-react";
 import { getDb } from "@/lib/db/store";
+import { JoinFacultyBanner } from "@/components/instructors/InstructorApplicationForm";
 
 export default function AProposPage() {
   const db = getDb();
@@ -22,13 +23,22 @@ export default function AProposPage() {
       </div>
 
       <section className="space-y-6">
-        <div>
-          <span className="text-xs font-extrabold uppercase tracking-wider text-[#5b21b6]">
-            Experts &amp; Instructeurs Agréés
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-            Équipe Pédagogique LYNX ACADEMY
-          </h2>
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span className="text-xs font-extrabold uppercase tracking-wider text-[#5b21b6]">
+              Experts &amp; Instructeurs Agréés
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+              Équipe Pédagogique LYNX ACADEMY
+            </h2>
+          </div>
+          <Link
+            href="/rejoindre-equipe-pedagogique"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-extrabold bg-[#5b21b6] text-white hover:bg-[#4c1d95] transition shrink-0 self-start sm:self-auto"
+          >
+            <UserPlus className="w-4 h-4 text-cyan-300" />
+            Rejoindre l&apos;équipe pédagogique
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -91,6 +101,8 @@ export default function AProposPage() {
           ))}
         </div>
       </section>
+
+      <JoinFacultyBanner />
 
       <div className="bg-white rounded-3xl border border-slate-200 p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div>

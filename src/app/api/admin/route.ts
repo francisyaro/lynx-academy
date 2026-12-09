@@ -9,6 +9,7 @@ import {
   adminCreateWebinar,
   adminRecordOfficialOhtaResult,
   adminUpdateInstructor,
+  adminUpdateInstructorApplicationStatus,
   adminUpdateSiteSettings,
   recordAuditLog,
 } from "@/lib/services/platform";
@@ -237,6 +238,16 @@ export async function POST(request: Request) {
         details: { transaction_ref: payment.transaction_ref },
       });
       return NextResponse.json({ payment });
+    }
+
+    if (action === "review_instructor_application") {
+      const updated = adminUpdateInstructorApplicationStatus(
+        user,
+        String(body.applicationId || ""),
+        body.status,
+        body.adminNotes ? String(body.adminNotes) : undefined
+      );
+      return NextResponse.json({ application: updated });
     }
 
     return NextResponse.json(

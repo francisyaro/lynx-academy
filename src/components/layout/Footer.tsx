@@ -92,6 +92,14 @@ export function Footer({ settings }: FooterProps) {
                   À propos d&apos;EHS LYNX AFRIK
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/rejoindre-equipe-pedagogique"
+                  className="hover:text-cyan-300 transition font-semibold text-cyan-300"
+                >
+                  Rejoindre l&apos;équipe pédagogique
+                </Link>
+              </li>
             </ul>
           </div>
 

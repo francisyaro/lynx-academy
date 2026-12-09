@@ -832,6 +832,7 @@ export function createInitialDatabaseState(): DatabaseSchema {
   return {
     profiles: structuredClone(INITIAL_PROFILES),
     instructors: structuredClone(INITIAL_INSTRUCTORS),
+    instructor_applications: [],
     courses: structuredClone(INITIAL_COURSES),
     course_sessions: [], // Aucun calendrier fictif n'est publié initialement ; programmable par l'admin
     chapters: structuredClone(INITIAL_CHAPTERS),

@@ -409,6 +409,36 @@ export interface SiteSettings {
   updated_at: string;
 }
 
+export type InstructorApplicationStatus =
+  | "pending"
+  | "shortlisted"
+  | "approved"
+  | "rejected";
+
+export interface InstructorApplication {
+  id: string;
+  reference: string;
+  first_name: string;
+  last_name: string;
+  email: string;
+  phone: string;
+  country: string;
+  city?: string;
+  linkedin_url?: string;
+  cv_or_portfolio_url?: string;
+  highest_degree: string;
+  certifications?: string;
+  years_experience: number;
+  expertise_domains: string[];
+  target_programs: string[];
+  teaching_experience: string;
+  motivation: string;
+  status: InstructorApplicationStatus;
+  admin_notes?: string;
+  reviewed_at?: string;
+  created_at: string;
+}
+
 export interface NotificationItem {
   id: string;
   user_id: string;
@@ -435,6 +465,7 @@ export interface AuditLog {
 export interface DatabaseSchema {
   profiles: Profile[];
   instructors: Instructor[];
+  instructor_applications: InstructorApplication[];
   courses: Course[];
   course_sessions: CourseSession[];
   chapters: Chapter[];

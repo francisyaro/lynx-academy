@@ -34,6 +34,9 @@ export function getDb(): DatabaseSchema {
       const raw = fs.readFileSync(DB_FILE, "utf-8");
       const parsed = JSON.parse(raw) as DatabaseSchema;
       if (parsed && Array.isArray(parsed.courses) && parsed.courses.length >= 8) {
+        if (!Array.isArray(parsed.instructor_applications)) {
+          parsed.instructor_applications = [];
+        }
         memoryStore = parsed;
         return memoryStore;
       }

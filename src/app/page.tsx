@@ -15,6 +15,7 @@ import {
 import { getDb } from "@/lib/db/store";
 import { getPublicCourses } from "@/lib/services/platform";
 import { CourseCard } from "@/components/courses/CourseCard";
+import { JoinFacultyBanner } from "@/components/instructors/InstructorApplicationForm";
 import { formatDateFR, formatXOF } from "@/lib/utils/format";
 
 export default function HomePage() {
@@ -478,6 +479,11 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* 5.1.7 CTA REJOINDRE L'ÉQUIPE PÉDAGOGIQUE */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <JoinFacultyBanner />
+      </div>
     </div>
   );
 }

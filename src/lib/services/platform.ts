@@ -16,6 +16,8 @@ import type {
   CourseStatus,
   Enrollment,
   Instructor,
+  InstructorApplication,
+  InstructorApplicationStatus,
   LibraryResource,
   NewsPost,
   NotificationItem,
@@ -1844,4 +1846,133 @@ export function adminCreateNewsPost(
   db.news_posts.unshift(post);
   saveDb(db);
   return post;
+}
+
+// ============================================================================
+// 10. CANDIDATURES À L'ÉQUIPE PÉDAGOGIQUE (DIRECTION ACADÉMIQUE)
+// ============================================================================
+
+export function submitInstructorApplication(input: {
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string;
+  country: string;
+  city?: string;
+  linkedinUrl?: string;
+  cvOrPortfolioUrl?: string;
+  highestDegree: string;
+  certifications?: string;
+  yearsExperience: number;
+  expertiseDomains: string[];
+  targetPrograms: string[];
+  teachingExperience: string;
+  motivation: string;
+}): InstructorApplication {
+  const email = input.email.trim().toLowerCase();
+  if (!input.firstName.trim() || !input.lastName.trim()) {
+    throw new Error("Le nom et le prénom sont obligatoires.");
+  }
+  if (!email || !email.includes("@")) {
+    throw new Error("Veuillez saisir une adresse e-mail valide.");
+  }
+  if (!input.phone.trim()) {
+    throw new Error("Le numéro de téléphone / WhatsApp est obligatoire.");
+  }
+  if (!input.highestDegree.trim()) {
+    throw new Error("Veuillez indiquer votre diplôme le plus élevé.");
+  }
+  if (!input.expertiseDomains.length) {
+    throw new Error(
+      "Veuillez sélectionner au moins un domaine d'expertise."
+    );
+  }
+  if (!input.motivation.trim() || input.motivation.trim().length < 20) {
+    throw new Error(
+      "Veuillez détailler votre motivation et votre proposition de valeur pédagogique (minimum 20 caractères)."
+    );
+  }
+
+  const db = getDb();
+  if (!Array.isArray(db.instructor_applications)) {
+    db.instructor_applications = [];
+  }
+
+  const now = new Date().toISOString();
+  const application: InstructorApplication = {
+    id: crypto.randomUUID(),
+    reference: `CAND-ACAD-${new Date().getFullYear()}-${Math.random()
+      .toString(36)
+      .substring(2, 6)
+      .toUpperCase()}`,
+    first_name: input.firstName.trim(),
+    last_name: input.lastName.trim(),
+    email,
+    phone: input.phone.trim(),
+    country: input.country.trim() || "Burkina Faso",
+    city: input.city?.trim(),
+    linkedin_url: input.linkedinUrl?.trim(),
+    cv_or_portfolio_url: input.cvOrPortfolioUrl?.trim(),
+    highest_degree: input.highestDegree.trim(),
+    certifications: input.certifications?.trim(),
+    years_experience: Math.max(0, Math.round(input.yearsExperience || 0)),
+    expertise_domains: input.expertiseDomains,
+    target_programs: input.targetPrograms.length
+      ? input.targetPrograms
+      : ["iCertOHTA"],
+    teaching_experience: input.teachingExperience.trim(),
+    motivation: input.motivation.trim(),
+    status: "pending",
+    created_at: now,
+  };
+
+  db.instructor_applications.unshift(application);
+  saveDb(db);
+
+  recordAuditLog({
+    action: "INSTRUCTOR_APPLICATION_SUBMITTED",
+    entityType: "instructor_application",
+    entityId: application.id,
+    details: {
+      reference: application.reference,
+      candidateEmail: application.email,
+      highestDegree: application.highestDegree,
+    },
+  });
+
+  return application;
+}
+
+export function adminUpdateInstructorApplicationStatus(
+  actor: Pick<Profile, "id" | "email" | "role">,
+  applicationId: string,
+  status: InstructorApplicationStatus,
+  adminNotes?: string
+): InstructorApplication {
+  if (actor.role !== "admin") {
+    throw new Error("Accès refusé : réservé à la Direction Académique / Administration.");
+  }
+  const db = getDb();
+  const app = (db.instructor_applications || []).find(
+    (a) => a.id === applicationId
+  );
+  if (!app) {
+    throw new Error("Dossier de candidature introuvable.");
+  }
+  app.status = status;
+  if (adminNotes !== undefined) {
+    app.admin_notes = adminNotes.trim();
+  }
+  app.reviewed_at = new Date().toISOString();
+  saveDb(db);
+
+  recordAuditLog({
+    actor,
+    action: "INSTRUCTOR_APPLICATION_REVIEWED",
+    entityType: "instructor_application",
+    entityId: app.id,
+    details: { reference: app.reference, status },
+  });
+
+  return app;
 }

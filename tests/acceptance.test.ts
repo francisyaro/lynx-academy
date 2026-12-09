@@ -8,6 +8,7 @@ import {
   adminCreateCourseSession,
   adminCreateOrUpdateCourse,
   adminRecordOfficialOhtaResult,
+  adminUpdateInstructorApplicationStatus,
   authenticateUser,
   getAuthorizedCourseLearningContent,
   getCourseBySlugOrId,
@@ -20,6 +21,7 @@ import {
   registerForWebinar,
   registerLearnerAccount,
   retryPaymentForOrder,
+  submitInstructorApplication,
 } from "@/lib/services/platform";
 
 describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
@@ -574,5 +576,36 @@ describe("LYNX ACADEMY — 21 Tests d'Acceptation Obligatoires", () => {
     const db = getDb();
     expect(db.orders.length).toBe(0);
     expect(db.payments.length).toBe(0);
+  });
+
+  it("Test 22 : un expert peut soumettre sa candidature pour rejoindre l'équipe pédagogique et l'administrateur peut l'évaluer", () => {
+    const app = submitInstructorApplication({
+      firstName: "Issaka",
+      lastName: "Ouédraogo",
+      email: "issaka.ouedraogo@hygiene.bf",
+      phone: "+226 70 12 34 56",
+      country: "Burkina Faso",
+      city: "Ouagadougou",
+      highestDegree: "Master II Hygiène Industrielle",
+      certifications: "iCertOHTA",
+      yearsExperience: 7,
+      expertiseDomains: ["Hygiène industrielle (Principes & ARECC)"],
+      targetPrograms: ["Programme iCertOHTA (Modules OHTA)"],
+      teachingExperience: "5 ans d'animation de formations techniques en industrie minière.",
+      motivation:
+        "Contribuer au déploiement des bonnes pratiques de métrologie et d'hygiène industrielle en Afrique francophone.",
+    });
+
+    expect(app.reference).toMatch(/^CAND-ACAD-/);
+    expect(app.status).toBe("pending");
+
+    const admin = authenticateUser("admin@ehslynx.com", "AdminLynx@2026");
+    const reviewed = adminUpdateInstructorApplicationStatus(
+      admin,
+      app.id,
+      "shortlisted",
+      "Profil très pertinent pour OHTA501."
+    );
+    expect(reviewed.status).toBe("shortlisted");
   });
 });

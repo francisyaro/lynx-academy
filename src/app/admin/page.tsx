@@ -49,6 +49,7 @@ export default async function AdminPage() {
       courses={db.courses}
       sessions={db.course_sessions}
       instructors={db.instructors}
+      instructorApplications={db.instructor_applications || []}
       learners={safeProfiles}
       enrollments={db.enrollments}
       payments={db.payments}
