@@ -19,9 +19,6 @@ export default function AProposPage() {
           LYNX ACADEMY — La plate-forme d&apos;excellence de formation et
           d&apos;information en hygiène industrielle et environnementale
         </h1>
-        <p className="text-violet-100 leading-relaxed text-sm sm:text-base max-w-4xl">
-          {settings.institution_presentation}
-        </p>
       </div>
 
       <section className="space-y-6">
