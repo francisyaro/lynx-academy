@@ -1936,7 +1936,7 @@ export function submitInstructorApplication(input: {
     details: {
       reference: application.reference,
       candidateEmail: application.email,
-      highestDegree: application.highestDegree,
+      highestDegree: application.highest_degree,
     },
   });
 
