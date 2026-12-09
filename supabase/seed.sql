@@ -52,12 +52,12 @@ INSERT INTO instructors (
   (
     '00000000-0000-0000-0000-000000000102',
     'Dr. Bertrand A.M. BATIONO, PhDc, PharmD, Msc Toxicology',
-    'Instructeur Lynx Academy',
-    'PhDc, Docteur en Pharmacie (PharmD), Master en Toxicologie',
-    'Instructeur Lynx Academy spécialisé en toxicologie professionnelle et évaluation des risques chimiques.',
-    'Biographie détaillée configurable par l''administrateur depuis le back-office.',
-    ARRAY['Toxicologie', 'Risques chimiques', 'Hygiène industrielle'],
-    NULL
+    'Toxicologue (Office de Santé des Travailleurs) | Instructeur Lynx Academy',
+    'Docteur en Pharmacie (PharmD) • Master en Toxicologie (spécialisé en toxicologie environnementale et en milieu de travail) • Doctorant en Toxicologie à l''Université Joseph Ki-Zerbo (Burkina Faso)',
+    'Toxicologue à l''Office de Santé des Travailleurs (OST), spécialisé en évaluation des expositions chimiques, surveillance biologique et prévention des risques chimiques.',
+    'Docteur en pharmacie et titulaire d''un Master en toxicologie (spécialisé en toxicologie environnementale et en milieu de travail), Bertrand Ange Marie BATIONO poursuit un doctorat en toxicologie à l''Université Joseph Ki-Zerbo du Burkina Faso. Toxicologue à l''Office de Santé des Travailleurs (OST), il intervient dans l''identification, l''évaluation des expositions, la surveillance biologique et la prévention des risques liés aux agents chimiques dans les secteurs industriel, minier, pétrolier et informel.',
+    ARRAY['Toxicologie générale, environnementale et professionnelle', 'Toxicité des substances chimiques et mécanismes d''action toxique', 'Identification et évaluation des risques chimiques', 'Voies d''exposition et devenir des substances toxiques dans l''organisme', 'Surveillance biologique de l''exposition professionnelle', 'Effets des expositions chimiques sur la santé', 'Prévention des risques chimiques en milieu professionnel'],
+    '/images/bertrand-bationo.jpg'
   ),
   (
     '00000000-0000-0000-0000-000000000103',

@@ -121,15 +121,25 @@ export const INITIAL_INSTRUCTORS: Instructor[] = [
   {
     id: "00000000-0000-0000-0000-000000000102",
     full_name: "Dr. Bertrand A.M. BATIONO, PhDc, PharmD, Msc Toxicology",
-    title: "Instructeur Lynx Academy",
-    qualifications: "PhDc, Docteur en Pharmacie (PharmD), Master en Toxicologie",
+    title: "Toxicologue (Office de Santé des Travailleurs) | Instructeur Lynx Academy",
+    qualifications:
+      "Docteur en Pharmacie (PharmD) • Master en Toxicologie (spécialisé en toxicologie environnementale et en milieu de travail) • Doctorant en Toxicologie à l'Université Joseph Ki-Zerbo (Burkina Faso)",
     short_bio:
-      "Instructeur Lynx Academy spécialisé en toxicologie professionnelle et évaluation des risques chimiques.",
+      "Toxicologue à l'Office de Santé des Travailleurs (OST), spécialisé en évaluation des expositions chimiques, surveillance biologique et prévention des risques chimiques.",
     full_bio:
-      "Biographie détaillée configurable par l'administrateur depuis le back-office (/admin > Formateurs).",
-    expertise_areas: ["Toxicologie", "Risques chimiques", "Hygiène industrielle"],
+      "Docteur en pharmacie et titulaire d'un Master en toxicologie (spécialisé en toxicologie environnementale et en milieu de travail), Bertrand Ange Marie BATIONO poursuit un doctorat en toxicologie à l'Université Joseph Ki-Zerbo du Burkina Faso. Toxicologue à l'Office de Santé des Travailleurs (OST), il intervient dans l'identification, l'évaluation des expositions, la surveillance biologique et la prévention des risques liés aux agents chimiques dans les secteurs industriel, minier, pétrolier et informel.",
+    expertise_areas: [
+      "Toxicologie générale, environnementale et professionnelle",
+      "Toxicité des substances chimiques et mécanismes d'action toxique",
+      "Identification et évaluation des risques chimiques",
+      "Voies d'exposition et devenir des substances toxiques dans l'organisme",
+      "Surveillance biologique de l'exposition professionnelle",
+      "Effets des expositions chimiques sur la santé",
+      "Prévention des risques chimiques en milieu professionnel",
+    ],
+    photo_url: "/images/bertrand-bationo.jpg",
     linkedin_url: "https://www.linkedin.com",
-    email: "info@ehslynx.com",
+    email: "bertrandbationon@gmail.com",
     is_active: true,
     updated_at: NOW,
   },
